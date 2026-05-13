@@ -1,0 +1,3804 @@
+{
+  "items": [
+    {
+      "id": "sig_00001",
+      "species_id": "spc_0008",
+      "media_id": "med_00001",
+      "detected_at": "2026-05-05T14:46:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.854,
+        "bbox": [
+          0.357,
+          0.156,
+          0.274,
+          0.312
+        ]
+      },
+      "weather": {
+        "at": "2026-05-05T14:46:00.000Z",
+        "temp_c": 12.6,
+        "humidity_pct": 71,
+        "cloud_cover_pct": 39,
+        "precip_mm": 0,
+        "wind_kph": 7.5,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-05-05T14:46:00.000Z",
+        "azimuth_deg": 119.35,
+        "altitude_deg": 48.32,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-05-05T10:08:59.923Z",
+          "end": "2026-05-05T10:46:03.979Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-05-05T23:44:53.707Z",
+          "end": "2026-05-06T00:21:57.763Z"
+        }
+      },
+      "computed_shade_level": 2
+    },
+    {
+      "id": "sig_00002",
+      "species_id": "spc_0014",
+      "media_id": "med_00001",
+      "detected_at": "2026-05-05T14:46:00.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0014",
+        "confidence": 0.783,
+        "bbox": [
+          0.321,
+          0.093,
+          0.212,
+          0.234
+        ]
+      },
+      "weather": {
+        "at": "2026-05-05T14:46:00.500Z",
+        "temp_c": 15.2,
+        "humidity_pct": 89,
+        "cloud_cover_pct": 71,
+        "precip_mm": 0.66,
+        "wind_kph": 8.6,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-05-05T14:46:00.500Z",
+        "azimuth_deg": 119.35,
+        "altitude_deg": 48.32,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-05-05T10:08:59.923Z",
+          "end": "2026-05-05T10:46:03.979Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-05-05T23:44:53.707Z",
+          "end": "2026-05-06T00:21:57.763Z"
+        }
+      },
+      "computed_shade_level": 2
+    },
+    {
+      "id": "sig_00003",
+      "species_id": "spc_0012",
+      "media_id": "med_00001",
+      "detected_at": "2026-05-05T14:46:01.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.791,
+        "bbox": [
+          0.212,
+          0.285,
+          0.237,
+          0.283
+        ]
+      },
+      "weather": {
+        "at": "2026-05-05T14:46:01.000Z",
+        "temp_c": 12.8,
+        "humidity_pct": 91,
+        "cloud_cover_pct": 81,
+        "precip_mm": 5.65,
+        "wind_kph": 14.6,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-05-05T14:46:01.000Z",
+        "azimuth_deg": 119.35,
+        "altitude_deg": 48.32,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-05-05T10:08:59.923Z",
+          "end": "2026-05-05T10:46:03.979Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-05-05T23:44:53.707Z",
+          "end": "2026-05-06T00:21:57.763Z"
+        }
+      },
+      "computed_shade_level": 2
+    },
+    {
+      "id": "sig_00004",
+      "species_id": "spc_0013",
+      "media_id": "med_00002",
+      "detected_at": "2025-11-17T18:44:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.97,
+        "bbox": [
+          0.392,
+          0.391,
+          0.201,
+          0.304
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:44:00.000Z",
+        "temp_c": 18.6,
+        "humidity_pct": 53,
+        "cloud_cover_pct": 25,
+        "precip_mm": 0,
+        "wind_kph": 8.5,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-11-17T18:44:00.000Z",
+        "azimuth_deg": 206.03,
+        "altitude_deg": 23.13,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00005",
+      "species_id": "spc_0010",
+      "media_id": "med_00003",
+      "detected_at": "2025-11-17T18:46:01.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.845,
+        "bbox": [
+          0.361,
+          0.437,
+          0.413,
+          0.226
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:46:01.000Z",
+        "temp_c": 17.1,
+        "humidity_pct": 56,
+        "cloud_cover_pct": 7,
+        "precip_mm": 0,
+        "wind_kph": 10.3,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-11-17T18:46:01.000Z",
+        "azimuth_deg": 206.52,
+        "altitude_deg": 22.96,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00006",
+      "species_id": "spc_0016",
+      "media_id": "med_00004",
+      "detected_at": "2025-11-17T18:45:54.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.743,
+        "bbox": [
+          0.106,
+          0.17,
+          0.417,
+          0.228
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:45:54.000Z",
+        "temp_c": 10.2,
+        "humidity_pct": 92,
+        "cloud_cover_pct": 80,
+        "precip_mm": 0.04,
+        "wind_kph": 5.3,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-11-17T18:45:54.000Z",
+        "azimuth_deg": 206.49,
+        "altitude_deg": 22.97,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00007",
+      "species_id": "spc_0008",
+      "media_id": "med_00005",
+      "detected_at": "2025-11-17T18:45:51.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.724,
+        "bbox": [
+          0.251,
+          0.095,
+          0.158,
+          0.345
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:45:51.000Z",
+        "temp_c": 21.1,
+        "humidity_pct": 56,
+        "cloud_cover_pct": 50,
+        "precip_mm": 0,
+        "wind_kph": 12.7,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-11-17T18:45:51.000Z",
+        "azimuth_deg": 206.48,
+        "altitude_deg": 22.98,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00008",
+      "species_id": "spc_0013",
+      "media_id": "med_00005",
+      "detected_at": "2025-11-17T18:45:51.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.81,
+        "bbox": [
+          0.291,
+          0.415,
+          0.214,
+          0.233
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:45:51.500Z",
+        "temp_c": 11.3,
+        "humidity_pct": 94,
+        "cloud_cover_pct": 71,
+        "precip_mm": 0.97,
+        "wind_kph": 0.1,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-11-17T18:45:51.500Z",
+        "azimuth_deg": 206.48,
+        "altitude_deg": 22.98,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00009",
+      "species_id": "spc_0009",
+      "media_id": "med_00005",
+      "detected_at": "2025-11-17T18:45:52.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0009",
+        "confidence": 0.745,
+        "bbox": [
+          0.261,
+          0.277,
+          0.197,
+          0.207
+        ]
+      },
+      "weather": {
+        "at": "2025-11-17T18:45:52.000Z",
+        "temp_c": 9.3,
+        "humidity_pct": 97,
+        "cloud_cover_pct": 86,
+        "precip_mm": 3.36,
+        "wind_kph": 21.2,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-11-17T18:45:52.000Z",
+        "azimuth_deg": 206.48,
+        "altitude_deg": 22.98,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-11-17T12:19:06.453Z",
+          "end": "2025-11-17T12:59:22.035Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-11-17T21:08:36.278Z",
+          "end": "2025-11-17T21:48:51.860Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00010",
+      "species_id": "spc_0012",
+      "media_id": "med_00006",
+      "detected_at": "2025-12-01T15:07:00.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.859,
+        "bbox": [
+          0.361,
+          0.404,
+          0.44,
+          0.195
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:07:00.000Z",
+        "temp_c": 21.4,
+        "humidity_pct": 73,
+        "cloud_cover_pct": 55,
+        "precip_mm": 0,
+        "wind_kph": 5.6,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-12-01T15:07:00.000Z",
+        "azimuth_deg": 150.63,
+        "altitude_deg": 18.96,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00011",
+      "species_id": "spc_0008",
+      "media_id": "med_00006",
+      "detected_at": "2025-12-01T15:07:00.500Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.796,
+        "bbox": [
+          0.402,
+          0.353,
+          0.404,
+          0.419
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:07:00.500Z",
+        "temp_c": 9.4,
+        "humidity_pct": 81,
+        "cloud_cover_pct": 98,
+        "precip_mm": 3.1,
+        "wind_kph": 15.2,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-12-01T15:07:00.500Z",
+        "azimuth_deg": 150.63,
+        "altitude_deg": 18.97,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00012",
+      "species_id": "spc_0014",
+      "media_id": "med_00007",
+      "detected_at": "2025-12-01T15:08:15.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0014",
+        "confidence": 0.898,
+        "bbox": [
+          0.247,
+          0.255,
+          0.262,
+          0.196
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:08:15.000Z",
+        "temp_c": 19,
+        "humidity_pct": 66,
+        "cloud_cover_pct": 23,
+        "precip_mm": 0,
+        "wind_kph": 9.1,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-12-01T15:08:15.000Z",
+        "azimuth_deg": 150.91,
+        "altitude_deg": 19.07,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00013",
+      "species_id": "spc_0012",
+      "media_id": "med_00008",
+      "detected_at": "2025-12-01T15:10:34.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.849,
+        "bbox": [
+          0.389,
+          0.21,
+          0.261,
+          0.327
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:10:34.000Z",
+        "temp_c": 18.4,
+        "humidity_pct": 67,
+        "cloud_cover_pct": 47,
+        "precip_mm": 0,
+        "wind_kph": 5.5,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-12-01T15:10:34.000Z",
+        "azimuth_deg": 151.44,
+        "altitude_deg": 19.28,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00014",
+      "species_id": "spc_0007",
+      "media_id": "med_00008",
+      "detected_at": "2025-12-01T15:10:34.500Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.803,
+        "bbox": [
+          0.405,
+          0.406,
+          0.244,
+          0.218
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:10:34.500Z",
+        "temp_c": 11.7,
+        "humidity_pct": 94,
+        "cloud_cover_pct": 98,
+        "precip_mm": 3.03,
+        "wind_kph": 10.3,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-12-01T15:10:34.500Z",
+        "azimuth_deg": 151.44,
+        "altitude_deg": 19.28,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00015",
+      "species_id": "spc_0011",
+      "media_id": "med_00008",
+      "detected_at": "2025-12-01T15:10:35.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0011",
+        "confidence": 0.807,
+        "bbox": [
+          0.183,
+          0.212,
+          0.372,
+          0.41
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:10:35.000Z",
+        "temp_c": 14.6,
+        "humidity_pct": 63,
+        "cloud_cover_pct": 95,
+        "precip_mm": 0.16,
+        "wind_kph": 15,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-12-01T15:10:35.000Z",
+        "azimuth_deg": 151.45,
+        "altitude_deg": 19.28,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00016",
+      "species_id": "spc_0015",
+      "media_id": "med_00009",
+      "detected_at": "2025-12-01T15:09:42.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0015",
+        "confidence": 0.892,
+        "bbox": [
+          0.337,
+          0.278,
+          0.205,
+          0.411
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:09:42.000Z",
+        "temp_c": 14.1,
+        "humidity_pct": 54,
+        "cloud_cover_pct": 7,
+        "precip_mm": 0,
+        "wind_kph": 5.2,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-12-01T15:09:42.000Z",
+        "azimuth_deg": 151.24,
+        "altitude_deg": 19.2,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00017",
+      "species_id": "spc_0010",
+      "media_id": "med_00009",
+      "detected_at": "2025-12-01T15:09:42.500Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.738,
+        "bbox": [
+          0.438,
+          0.069,
+          0.364,
+          0.23
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:09:42.500Z",
+        "temp_c": 15,
+        "humidity_pct": 84,
+        "cloud_cover_pct": 74,
+        "precip_mm": 0.7,
+        "wind_kph": 16,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-12-01T15:09:42.500Z",
+        "azimuth_deg": 151.25,
+        "altitude_deg": 19.2,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00018",
+      "species_id": "spc_0007",
+      "media_id": "med_00009",
+      "detected_at": "2025-12-01T15:09:43.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.856,
+        "bbox": [
+          0.305,
+          0.251,
+          0.382,
+          0.365
+        ]
+      },
+      "weather": {
+        "at": "2025-12-01T15:09:43.000Z",
+        "temp_c": 14.6,
+        "humidity_pct": 58,
+        "cloud_cover_pct": 14,
+        "precip_mm": 0,
+        "wind_kph": 6.8,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-12-01T15:09:43.000Z",
+        "azimuth_deg": 151.25,
+        "altitude_deg": 19.2,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-12-01T12:36:11.936Z",
+          "end": "2025-12-01T13:18:24.637Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-01T20:57:53.720Z",
+          "end": "2025-12-01T21:40:06.421Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00019",
+      "species_id": "spc_0007",
+      "media_id": "med_00010",
+      "detected_at": "2025-08-15T15:59:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.882,
+        "bbox": [
+          0.204,
+          0.398,
+          0.226,
+          0.303
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T15:59:00.000Z",
+        "temp_c": 12.2,
+        "humidity_pct": 88,
+        "cloud_cover_pct": 84,
+        "precip_mm": 5.22,
+        "wind_kph": 6.3,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-08-15T15:59:00.000Z",
+        "azimuth_deg": 142.6,
+        "altitude_deg": 55.37,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00020",
+      "species_id": "spc_0016",
+      "media_id": "med_00011",
+      "detected_at": "2025-08-15T16:02:28.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.74,
+        "bbox": [
+          0.242,
+          0.292,
+          0.18,
+          0.288
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:02:28.000Z",
+        "temp_c": 17.9,
+        "humidity_pct": 69,
+        "cloud_cover_pct": 73,
+        "precip_mm": 0.93,
+        "wind_kph": 8.3,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-08-15T16:02:28.000Z",
+        "azimuth_deg": 143.93,
+        "altitude_deg": 55.74,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00021",
+      "species_id": "spc_0008",
+      "media_id": "med_00011",
+      "detected_at": "2025-08-15T16:02:28.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.837,
+        "bbox": [
+          0.343,
+          0.133,
+          0.433,
+          0.349
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:02:28.500Z",
+        "temp_c": 23.3,
+        "humidity_pct": 57,
+        "cloud_cover_pct": 6,
+        "precip_mm": 0,
+        "wind_kph": 8.9,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-08-15T16:02:28.500Z",
+        "azimuth_deg": 143.93,
+        "altitude_deg": 55.74,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00022",
+      "species_id": "spc_0015",
+      "media_id": "med_00012",
+      "detected_at": "2025-08-15T16:03:18.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0015",
+        "confidence": 0.791,
+        "bbox": [
+          0.174,
+          0.14,
+          0.289,
+          0.206
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:03:18.000Z",
+        "temp_c": 18.1,
+        "humidity_pct": 71,
+        "cloud_cover_pct": 35,
+        "precip_mm": 0,
+        "wind_kph": 6.8,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-08-15T16:03:18.000Z",
+        "azimuth_deg": 144.25,
+        "altitude_deg": 55.83,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00023",
+      "species_id": "spc_0004",
+      "media_id": "med_00012",
+      "detected_at": "2025-08-15T16:03:18.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0004",
+        "confidence": 0.879,
+        "bbox": [
+          0.384,
+          0.327,
+          0.196,
+          0.313
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:03:18.500Z",
+        "temp_c": 19.2,
+        "humidity_pct": 57,
+        "cloud_cover_pct": 13,
+        "precip_mm": 0,
+        "wind_kph": 9.5,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-08-15T16:03:18.500Z",
+        "azimuth_deg": 144.26,
+        "altitude_deg": 55.83,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00024",
+      "species_id": "spc_0004",
+      "media_id": "med_00013",
+      "detected_at": "2025-08-15T16:01:03.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0004",
+        "confidence": 0.795,
+        "bbox": [
+          0.164,
+          0.279,
+          0.224,
+          0.308
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:01:03.000Z",
+        "temp_c": 20.3,
+        "humidity_pct": 69,
+        "cloud_cover_pct": 39,
+        "precip_mm": 0,
+        "wind_kph": 13,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-08-15T16:01:03.000Z",
+        "azimuth_deg": 143.38,
+        "altitude_deg": 55.59,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00025",
+      "species_id": "spc_0012",
+      "media_id": "med_00013",
+      "detected_at": "2025-08-15T16:01:03.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.831,
+        "bbox": [
+          0.093,
+          0.445,
+          0.287,
+          0.373
+        ]
+      },
+      "weather": {
+        "at": "2025-08-15T16:01:03.500Z",
+        "temp_c": 18.2,
+        "humidity_pct": 56,
+        "cloud_cover_pct": 54,
+        "precip_mm": 0,
+        "wind_kph": 6.1,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-08-15T16:01:03.500Z",
+        "azimuth_deg": 143.38,
+        "altitude_deg": 55.59,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-08-15T10:26:48.053Z",
+          "end": "2025-08-15T11:03:10.410Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-08-15T23:43:37.392Z",
+          "end": "2025-08-16T00:19:59.749Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00026",
+      "species_id": "spc_0016",
+      "media_id": "med_00014",
+      "detected_at": "2026-01-12T07:37:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.741,
+        "bbox": [
+          0.208,
+          0.084,
+          0.387,
+          0.419
+        ]
+      },
+      "weather": {
+        "at": "2026-01-12T07:37:00.000Z",
+        "temp_c": 15.3,
+        "humidity_pct": 90,
+        "cloud_cover_pct": 88,
+        "precip_mm": 0.14,
+        "wind_kph": 9.2,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-01-12T07:37:00.000Z",
+        "azimuth_deg": 61.58,
+        "altitude_deg": -55.15,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-01-12T12:53:55.044Z",
+          "end": "2026-01-12T13:35:57.372Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-12T21:17:52.727Z",
+          "end": "2026-01-12T21:59:55.055Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00027",
+      "species_id": "spc_0011",
+      "media_id": "med_00014",
+      "detected_at": "2026-01-12T07:37:00.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0011",
+        "confidence": 0.889,
+        "bbox": [
+          0.409,
+          0.408,
+          0.332,
+          0.161
+        ]
+      },
+      "weather": {
+        "at": "2026-01-12T07:37:00.500Z",
+        "temp_c": 12.2,
+        "humidity_pct": 76,
+        "cloud_cover_pct": 84,
+        "precip_mm": 0.92,
+        "wind_kph": 10.9,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-01-12T07:37:00.500Z",
+        "azimuth_deg": 61.59,
+        "altitude_deg": -55.14,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-01-12T12:53:55.044Z",
+          "end": "2026-01-12T13:35:57.372Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-12T21:17:52.727Z",
+          "end": "2026-01-12T21:59:55.055Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00028",
+      "species_id": "spc_0010",
+      "media_id": "med_00014",
+      "detected_at": "2026-01-12T07:37:01.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.958,
+        "bbox": [
+          0.406,
+          0.054,
+          0.204,
+          0.254
+        ]
+      },
+      "weather": {
+        "at": "2026-01-12T07:37:01.000Z",
+        "temp_c": 16.6,
+        "humidity_pct": 74,
+        "cloud_cover_pct": 53,
+        "precip_mm": 0,
+        "wind_kph": 9.7,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-01-12T07:37:01.000Z",
+        "azimuth_deg": 61.59,
+        "altitude_deg": -55.14,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-01-12T12:53:55.044Z",
+          "end": "2026-01-12T13:35:57.372Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-12T21:17:52.727Z",
+          "end": "2026-01-12T21:59:55.055Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00029",
+      "species_id": "spc_0014",
+      "media_id": "med_00015",
+      "detected_at": "2026-01-12T07:40:40.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0014",
+        "confidence": 0.736,
+        "bbox": [
+          0.199,
+          0.103,
+          0.34,
+          0.411
+        ]
+      },
+      "weather": {
+        "at": "2026-01-12T07:40:40.000Z",
+        "temp_c": 10.7,
+        "humidity_pct": 81,
+        "cloud_cover_pct": 88,
+        "precip_mm": 1.31,
+        "wind_kph": 9,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-01-12T07:40:40.000Z",
+        "azimuth_deg": 62.66,
+        "altitude_deg": -54.56,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-01-12T12:53:55.044Z",
+          "end": "2026-01-12T13:35:57.372Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-12T21:17:52.727Z",
+          "end": "2026-01-12T21:59:55.055Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00030",
+      "species_id": "spc_0015",
+      "media_id": "med_00016",
+      "detected_at": "2026-02-26T14:31:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0015",
+        "confidence": 0.968,
+        "bbox": [
+          0.336,
+          0.32,
+          0.278,
+          0.231
+        ]
+      },
+      "weather": {
+        "at": "2026-02-26T14:31:00.000Z",
+        "temp_c": 19.3,
+        "humidity_pct": 51,
+        "cloud_cover_pct": 41,
+        "precip_mm": 0,
+        "wind_kph": 10.6,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-02-26T14:31:00.000Z",
+        "azimuth_deg": 130.32,
+        "altitude_deg": 23.66,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-02-26T12:03:45.574Z",
+          "end": "2026-02-26T12:39:49.145Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-26T22:24:00.459Z",
+          "end": "2026-02-26T23:00:04.030Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00031",
+      "species_id": "spc_0010",
+      "media_id": "med_00017",
+      "detected_at": "2026-02-26T14:34:06.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.831,
+        "bbox": [
+          0.112,
+          0.329,
+          0.413,
+          0.414
+        ]
+      },
+      "weather": {
+        "at": "2026-02-26T14:34:06.000Z",
+        "temp_c": 18.9,
+        "humidity_pct": 47,
+        "cloud_cover_pct": 12,
+        "precip_mm": 0,
+        "wind_kph": 9.5,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-02-26T14:34:06.000Z",
+        "azimuth_deg": 131.02,
+        "altitude_deg": 24.08,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-02-26T12:03:45.574Z",
+          "end": "2026-02-26T12:39:49.145Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-26T22:24:00.459Z",
+          "end": "2026-02-26T23:00:04.030Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00032",
+      "species_id": "spc_0013",
+      "media_id": "med_00017",
+      "detected_at": "2026-02-26T14:34:06.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.833,
+        "bbox": [
+          0.291,
+          0.437,
+          0.392,
+          0.189
+        ]
+      },
+      "weather": {
+        "at": "2026-02-26T14:34:06.500Z",
+        "temp_c": 19.8,
+        "humidity_pct": 42,
+        "cloud_cover_pct": 6,
+        "precip_mm": 0,
+        "wind_kph": 8,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-02-26T14:34:06.500Z",
+        "azimuth_deg": 131.02,
+        "altitude_deg": 24.08,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-02-26T12:03:45.574Z",
+          "end": "2026-02-26T12:39:49.145Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-26T22:24:00.459Z",
+          "end": "2026-02-26T23:00:04.030Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00033",
+      "species_id": "spc_0016",
+      "media_id": "med_00017",
+      "detected_at": "2026-02-26T14:34:07.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.82,
+        "bbox": [
+          0.248,
+          0.206,
+          0.281,
+          0.212
+        ]
+      },
+      "weather": {
+        "at": "2026-02-26T14:34:07.000Z",
+        "temp_c": 15.9,
+        "humidity_pct": 82,
+        "cloud_cover_pct": 82,
+        "precip_mm": 0.46,
+        "wind_kph": 5.1,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-02-26T14:34:07.000Z",
+        "azimuth_deg": 131.02,
+        "altitude_deg": 24.09,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-02-26T12:03:45.574Z",
+          "end": "2026-02-26T12:39:49.145Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-26T22:24:00.459Z",
+          "end": "2026-02-26T23:00:04.030Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00034",
+      "species_id": "spc_0012",
+      "media_id": "med_00018",
+      "detected_at": "2026-04-05T11:43:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.859,
+        "bbox": [
+          0.063,
+          0.159,
+          0.22,
+          0.326
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:43:00.000Z",
+        "temp_c": 12.6,
+        "humidity_pct": 94,
+        "cloud_cover_pct": 84,
+        "precip_mm": 4.69,
+        "wind_kph": 8.8,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-04-05T11:43:00.000Z",
+        "azimuth_deg": 89.47,
+        "altitude_deg": 8.17,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00035",
+      "species_id": "spc_0008",
+      "media_id": "med_00018",
+      "detected_at": "2026-04-05T11:43:00.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.741,
+        "bbox": [
+          0.208,
+          0.104,
+          0.341,
+          0.199
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:43:00.500Z",
+        "temp_c": 11.5,
+        "humidity_pct": 92,
+        "cloud_cover_pct": 68,
+        "precip_mm": 0.01,
+        "wind_kph": 4.5,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2026-04-05T11:43:00.500Z",
+        "azimuth_deg": 89.48,
+        "altitude_deg": 8.18,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00036",
+      "species_id": "spc_0011",
+      "media_id": "med_00018",
+      "detected_at": "2026-04-05T11:43:01.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0011",
+        "confidence": 0.972,
+        "bbox": [
+          0.264,
+          0.147,
+          0.433,
+          0.412
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:43:01.000Z",
+        "temp_c": 15.6,
+        "humidity_pct": 69,
+        "cloud_cover_pct": 86,
+        "precip_mm": 0.06,
+        "wind_kph": 10.4,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-04-05T11:43:01.000Z",
+        "azimuth_deg": 89.48,
+        "altitude_deg": 8.18,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00037",
+      "species_id": "spc_0013",
+      "media_id": "med_00019",
+      "detected_at": "2026-04-05T11:46:12.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.763,
+        "bbox": [
+          0.408,
+          0.264,
+          0.308,
+          0.414
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:46:12.000Z",
+        "temp_c": 17.3,
+        "humidity_pct": 56,
+        "cloud_cover_pct": 7,
+        "precip_mm": 0,
+        "wind_kph": 4.1,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-04-05T11:46:12.000Z",
+        "azimuth_deg": 90.03,
+        "altitude_deg": 8.75,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00038",
+      "species_id": "spc_0008",
+      "media_id": "med_00019",
+      "detected_at": "2026-04-05T11:46:12.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.746,
+        "bbox": [
+          0.256,
+          0.37,
+          0.15,
+          0.234
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:46:12.500Z",
+        "temp_c": 14.7,
+        "humidity_pct": 63,
+        "cloud_cover_pct": 29,
+        "precip_mm": 0,
+        "wind_kph": 12.9,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-04-05T11:46:12.500Z",
+        "azimuth_deg": 90.03,
+        "altitude_deg": 8.75,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00039",
+      "species_id": "spc_0012",
+      "media_id": "med_00020",
+      "detected_at": "2026-04-05T11:44:36.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.769,
+        "bbox": [
+          0.287,
+          0.353,
+          0.313,
+          0.395
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:44:36.000Z",
+        "temp_c": 22.5,
+        "humidity_pct": 68,
+        "cloud_cover_pct": 33,
+        "precip_mm": 0,
+        "wind_kph": 10.7,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-04-05T11:44:36.000Z",
+        "azimuth_deg": 89.75,
+        "altitude_deg": 8.46,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00040",
+      "species_id": "spc_0010",
+      "media_id": "med_00021",
+      "detected_at": "2026-04-05T11:55:24.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.801,
+        "bbox": [
+          0.281,
+          0.251,
+          0.27,
+          0.244
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:55:24.000Z",
+        "temp_c": 19.8,
+        "humidity_pct": 36,
+        "cloud_cover_pct": 9,
+        "precip_mm": 0,
+        "wind_kph": 10,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-04-05T11:55:24.000Z",
+        "azimuth_deg": 91.62,
+        "altitude_deg": 10.42,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00041",
+      "species_id": "spc_0012",
+      "media_id": "med_00021",
+      "detected_at": "2026-04-05T11:55:24.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.742,
+        "bbox": [
+          0.399,
+          0.205,
+          0.214,
+          0.417
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:55:24.500Z",
+        "temp_c": 9.4,
+        "humidity_pct": 86,
+        "cloud_cover_pct": 80,
+        "precip_mm": 7.84,
+        "wind_kph": 20.7,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-04-05T11:55:24.500Z",
+        "azimuth_deg": 91.62,
+        "altitude_deg": 10.42,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00042",
+      "species_id": "spc_0013",
+      "media_id": "med_00021",
+      "detected_at": "2026-04-05T11:55:25.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.817,
+        "bbox": [
+          0.374,
+          0.189,
+          0.199,
+          0.339
+        ]
+      },
+      "weather": {
+        "at": "2026-04-05T11:55:25.000Z",
+        "temp_c": 19.9,
+        "humidity_pct": 67,
+        "cloud_cover_pct": 28,
+        "precip_mm": 0,
+        "wind_kph": 13.8,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-04-05T11:55:25.000Z",
+        "azimuth_deg": 91.62,
+        "altitude_deg": 10.42,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-05T10:56:16.371Z",
+          "end": "2026-04-05T11:31:17.503Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-05T23:11:24.743Z",
+          "end": "2026-04-05T23:46:25.875Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00043",
+      "species_id": "spc_0013",
+      "media_id": "med_00022",
+      "detected_at": "2025-12-10T10:25:00.000Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.95,
+        "bbox": [
+          0.196,
+          0.095,
+          0.436,
+          0.283
+        ]
+      },
+      "weather": {
+        "at": "2025-12-10T10:25:00.000Z",
+        "temp_c": 9.4,
+        "humidity_pct": 83,
+        "cloud_cover_pct": 84,
+        "precip_mm": 5.96,
+        "wind_kph": 19.1,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-12-10T10:25:00.000Z",
+        "azimuth_deg": 99.8,
+        "altitude_deg": -23.61,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-10T12:45:10.110Z",
+          "end": "2025-12-10T13:28:16.844Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-10T20:55:27.673Z",
+          "end": "2025-12-10T21:38:34.407Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00044",
+      "species_id": "spc_0010",
+      "media_id": "med_00022",
+      "detected_at": "2025-12-10T10:25:00.500Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.756,
+        "bbox": [
+          0.381,
+          0.401,
+          0.212,
+          0.205
+        ]
+      },
+      "weather": {
+        "at": "2025-12-10T10:25:00.500Z",
+        "temp_c": 17.2,
+        "humidity_pct": 79,
+        "cloud_cover_pct": 96,
+        "precip_mm": 0.03,
+        "wind_kph": 11.3,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-12-10T10:25:00.500Z",
+        "azimuth_deg": 99.81,
+        "altitude_deg": -23.61,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-10T12:45:10.110Z",
+          "end": "2025-12-10T13:28:16.844Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-10T20:55:27.673Z",
+          "end": "2025-12-10T21:38:34.407Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00045",
+      "species_id": "spc_0007",
+      "media_id": "med_00023",
+      "detected_at": "2025-12-10T10:28:49.000Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.77,
+        "bbox": [
+          0.254,
+          0.227,
+          0.301,
+          0.3
+        ]
+      },
+      "weather": {
+        "at": "2025-12-10T10:28:49.000Z",
+        "temp_c": 17.7,
+        "humidity_pct": 83,
+        "cloud_cover_pct": 85,
+        "precip_mm": 0.63,
+        "wind_kph": 6.4,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-12-10T10:28:49.000Z",
+        "azimuth_deg": 100.41,
+        "altitude_deg": -22.93,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-10T12:45:10.110Z",
+          "end": "2025-12-10T13:28:16.844Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-10T20:55:27.673Z",
+          "end": "2025-12-10T21:38:34.407Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00046",
+      "species_id": "spc_0010",
+      "media_id": "med_00023",
+      "detected_at": "2025-12-10T10:28:49.500Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.771,
+        "bbox": [
+          0.113,
+          0.415,
+          0.241,
+          0.448
+        ]
+      },
+      "weather": {
+        "at": "2025-12-10T10:28:49.500Z",
+        "temp_c": 11.6,
+        "humidity_pct": 98,
+        "cloud_cover_pct": 71,
+        "precip_mm": 0.06,
+        "wind_kph": 2.8,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-12-10T10:28:49.500Z",
+        "azimuth_deg": 100.41,
+        "altitude_deg": -22.93,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-10T12:45:10.110Z",
+          "end": "2025-12-10T13:28:16.844Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-10T20:55:27.673Z",
+          "end": "2025-12-10T21:38:34.407Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00047",
+      "species_id": "spc_0008",
+      "media_id": "med_00023",
+      "detected_at": "2025-12-10T10:28:50.000Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.729,
+        "bbox": [
+          0.438,
+          0.429,
+          0.317,
+          0.303
+        ]
+      },
+      "weather": {
+        "at": "2025-12-10T10:28:50.000Z",
+        "temp_c": 15.5,
+        "humidity_pct": 43,
+        "cloud_cover_pct": 1,
+        "precip_mm": 0,
+        "wind_kph": 9.2,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-12-10T10:28:50.000Z",
+        "azimuth_deg": 100.41,
+        "altitude_deg": -22.92,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-10T12:45:10.110Z",
+          "end": "2025-12-10T13:28:16.844Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-10T20:55:27.673Z",
+          "end": "2025-12-10T21:38:34.407Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00048",
+      "species_id": "spc_0012",
+      "media_id": "med_00024",
+      "detected_at": "2026-01-27T15:32:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.727,
+        "bbox": [
+          0.32,
+          0.213,
+          0.368,
+          0.246
+        ]
+      },
+      "weather": {
+        "at": "2026-01-27T15:32:00.000Z",
+        "temp_c": 9,
+        "humidity_pct": 95,
+        "cloud_cover_pct": 73,
+        "precip_mm": 0.69,
+        "wind_kph": 4.6,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2026-01-27T15:32:00.000Z",
+        "azimuth_deg": 149.55,
+        "altitude_deg": 22.2,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-01-27T12:43:48.254Z",
+          "end": "2026-01-27T13:23:41.455Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-27T21:39:13.901Z",
+          "end": "2026-01-27T22:19:07.103Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00049",
+      "species_id": "spc_0013",
+      "media_id": "med_00024",
+      "detected_at": "2026-01-27T15:32:00.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.776,
+        "bbox": [
+          0.084,
+          0.062,
+          0.441,
+          0.285
+        ]
+      },
+      "weather": {
+        "at": "2026-01-27T15:32:00.500Z",
+        "temp_c": 11.7,
+        "humidity_pct": 79,
+        "cloud_cover_pct": 89,
+        "precip_mm": 0.83,
+        "wind_kph": 11.3,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-01-27T15:32:00.500Z",
+        "azimuth_deg": 149.55,
+        "altitude_deg": 22.21,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-01-27T12:43:48.254Z",
+          "end": "2026-01-27T13:23:41.455Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-27T21:39:13.901Z",
+          "end": "2026-01-27T22:19:07.103Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00050",
+      "species_id": "spc_0016",
+      "media_id": "med_00024",
+      "detected_at": "2026-01-27T15:32:01.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.888,
+        "bbox": [
+          0.446,
+          0.117,
+          0.282,
+          0.268
+        ]
+      },
+      "weather": {
+        "at": "2026-01-27T15:32:01.000Z",
+        "temp_c": 9.9,
+        "humidity_pct": 92,
+        "cloud_cover_pct": 89,
+        "precip_mm": 5.99,
+        "wind_kph": 15.7,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-01-27T15:32:01.000Z",
+        "azimuth_deg": 149.55,
+        "altitude_deg": 22.21,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-01-27T12:43:48.254Z",
+          "end": "2026-01-27T13:23:41.455Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-27T21:39:13.901Z",
+          "end": "2026-01-27T22:19:07.103Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00051",
+      "species_id": "spc_0010",
+      "media_id": "med_00025",
+      "detected_at": "2025-03-22T07:07:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.864,
+        "bbox": [
+          0.126,
+          0.228,
+          0.252,
+          0.169
+        ]
+      },
+      "weather": {
+        "at": "2025-03-22T07:07:00.000Z",
+        "temp_c": 10,
+        "humidity_pct": 92,
+        "cloud_cover_pct": 99,
+        "precip_mm": 1.26,
+        "wind_kph": 11.3,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-03-22T07:07:00.000Z",
+        "azimuth_deg": 34.35,
+        "altitude_deg": -40.22,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-03-22T11:21:03.360Z",
+          "end": "2025-03-22T11:55:54.923Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-03-22T22:55:18.612Z",
+          "end": "2025-03-22T23:30:10.175Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00052",
+      "species_id": "spc_0013",
+      "media_id": "med_00025",
+      "detected_at": "2025-03-22T07:07:00.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.884,
+        "bbox": [
+          0.275,
+          0.092,
+          0.38,
+          0.355
+        ]
+      },
+      "weather": {
+        "at": "2025-03-22T07:07:00.500Z",
+        "temp_c": 16.3,
+        "humidity_pct": 48,
+        "cloud_cover_pct": 11,
+        "precip_mm": 0,
+        "wind_kph": 11,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-03-22T07:07:00.500Z",
+        "azimuth_deg": 34.36,
+        "altitude_deg": -40.22,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-03-22T11:21:03.360Z",
+          "end": "2025-03-22T11:55:54.923Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-03-22T22:55:18.612Z",
+          "end": "2025-03-22T23:30:10.175Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00053",
+      "species_id": "spc_0007",
+      "media_id": "med_00025",
+      "detected_at": "2025-03-22T07:07:01.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.976,
+        "bbox": [
+          0.19,
+          0.34,
+          0.209,
+          0.262
+        ]
+      },
+      "weather": {
+        "at": "2025-03-22T07:07:01.000Z",
+        "temp_c": 15,
+        "humidity_pct": 75,
+        "cloud_cover_pct": 92,
+        "precip_mm": 0.97,
+        "wind_kph": 14,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-03-22T07:07:01.000Z",
+        "azimuth_deg": 34.36,
+        "altitude_deg": -40.22,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-03-22T11:21:03.360Z",
+          "end": "2025-03-22T11:55:54.923Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-03-22T22:55:18.612Z",
+          "end": "2025-03-22T23:30:10.175Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00054",
+      "species_id": "spc_0008",
+      "media_id": "med_00026",
+      "detected_at": "2025-03-22T07:08:38.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.974,
+        "bbox": [
+          0.112,
+          0.301,
+          0.328,
+          0.182
+        ]
+      },
+      "weather": {
+        "at": "2025-03-22T07:08:38.000Z",
+        "temp_c": 12.7,
+        "humidity_pct": 100,
+        "cloud_cover_pct": 65,
+        "precip_mm": 0.47,
+        "wind_kph": 4.4,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-03-22T07:08:38.000Z",
+        "azimuth_deg": 34.84,
+        "altitude_deg": -40.06,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-03-22T11:21:03.360Z",
+          "end": "2025-03-22T11:55:54.923Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-03-22T22:55:18.612Z",
+          "end": "2025-03-22T23:30:10.175Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00055",
+      "species_id": "spc_0014",
+      "media_id": "med_00026",
+      "detected_at": "2025-03-22T07:08:38.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0014",
+        "confidence": 0.785,
+        "bbox": [
+          0.248,
+          0.161,
+          0.323,
+          0.415
+        ]
+      },
+      "weather": {
+        "at": "2025-03-22T07:08:38.500Z",
+        "temp_c": 23.8,
+        "humidity_pct": 61,
+        "cloud_cover_pct": 36,
+        "precip_mm": 0,
+        "wind_kph": 8.2,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-03-22T07:08:38.500Z",
+        "azimuth_deg": 34.84,
+        "altitude_deg": -40.05,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-03-22T11:21:03.360Z",
+          "end": "2025-03-22T11:55:54.923Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-03-22T22:55:18.612Z",
+          "end": "2025-03-22T23:30:10.175Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00056",
+      "species_id": "spc_0016",
+      "media_id": "med_00027",
+      "detected_at": "2026-01-18T11:30:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.91,
+        "bbox": [
+          0.089,
+          0.065,
+          0.164,
+          0.338
+        ]
+      },
+      "weather": {
+        "at": "2026-01-18T11:30:00.000Z",
+        "temp_c": 10.6,
+        "humidity_pct": 94,
+        "cloud_cover_pct": 93,
+        "precip_mm": 0.51,
+        "wind_kph": 0.2,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2026-01-18T11:30:00.000Z",
+        "azimuth_deg": 105.49,
+        "altitude_deg": -13.72,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-01-18T12:50:51.574Z",
+          "end": "2026-01-18T13:32:05.077Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-18T21:25:59.815Z",
+          "end": "2026-01-18T22:07:13.318Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00057",
+      "species_id": "spc_0008",
+      "media_id": "med_00028",
+      "detected_at": "2026-01-03T16:25:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.776,
+        "bbox": [
+          0.411,
+          0.333,
+          0.23,
+          0.429
+        ]
+      },
+      "weather": {
+        "at": "2026-01-03T16:25:00.000Z",
+        "temp_c": 15.9,
+        "humidity_pct": 96,
+        "cloud_cover_pct": 86,
+        "precip_mm": 5.59,
+        "wind_kph": 14.7,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-01-03T16:25:00.000Z",
+        "azimuth_deg": 165.73,
+        "altitude_deg": 22.24,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-01-03T12:55:50.067Z",
+          "end": "2026-01-03T13:38:50.137Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-03T21:07:28.465Z",
+          "end": "2026-01-03T21:50:28.536Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00058",
+      "species_id": "spc_0016",
+      "media_id": "med_00028",
+      "detected_at": "2026-01-03T16:25:00.500Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.939,
+        "bbox": [
+          0.416,
+          0.395,
+          0.449,
+          0.282
+        ]
+      },
+      "weather": {
+        "at": "2026-01-03T16:25:00.500Z",
+        "temp_c": 15.5,
+        "humidity_pct": 78,
+        "cloud_cover_pct": 98,
+        "precip_mm": 0.61,
+        "wind_kph": 13.1,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-01-03T16:25:00.500Z",
+        "azimuth_deg": 165.73,
+        "altitude_deg": 22.24,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-01-03T12:55:50.067Z",
+          "end": "2026-01-03T13:38:50.137Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-01-03T21:07:28.465Z",
+          "end": "2026-01-03T21:50:28.536Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00059",
+      "species_id": "spc_0013",
+      "media_id": "med_00029",
+      "detected_at": "2026-02-23T09:28:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0013",
+        "confidence": 0.857,
+        "bbox": [
+          0.155,
+          0.091,
+          0.212,
+          0.205
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:28:00.000Z",
+        "temp_c": 21.5,
+        "humidity_pct": 37,
+        "cloud_cover_pct": 8,
+        "precip_mm": 0,
+        "wind_kph": 9.7,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-02-23T09:28:00.000Z",
+        "azimuth_deg": 75.18,
+        "altitude_deg": -28.96,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00060",
+      "species_id": "spc_0014",
+      "media_id": "med_00029",
+      "detected_at": "2026-02-23T09:28:00.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0014",
+        "confidence": 0.834,
+        "bbox": [
+          0.186,
+          0.151,
+          0.371,
+          0.276
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:28:00.500Z",
+        "temp_c": 12.8,
+        "humidity_pct": 97,
+        "cloud_cover_pct": 76,
+        "precip_mm": 0.81,
+        "wind_kph": 5.4,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2026-02-23T09:28:00.500Z",
+        "azimuth_deg": 75.19,
+        "altitude_deg": -28.96,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00061",
+      "species_id": "spc_0016",
+      "media_id": "med_00030",
+      "detected_at": "2026-02-23T09:29:37.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.767,
+        "bbox": [
+          0.075,
+          0.422,
+          0.357,
+          0.189
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:29:37.000Z",
+        "temp_c": 10.6,
+        "humidity_pct": 91,
+        "cloud_cover_pct": 85,
+        "precip_mm": 1.97,
+        "wind_kph": 6.9,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2026-02-23T09:29:37.000Z",
+        "azimuth_deg": 75.5,
+        "altitude_deg": -28.67,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00062",
+      "species_id": "spc_0015",
+      "media_id": "med_00030",
+      "detected_at": "2026-02-23T09:29:37.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0015",
+        "confidence": 0.733,
+        "bbox": [
+          0.398,
+          0.077,
+          0.174,
+          0.433
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:29:37.500Z",
+        "temp_c": 24.3,
+        "humidity_pct": 40,
+        "cloud_cover_pct": 5,
+        "precip_mm": 0,
+        "wind_kph": 7.3,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-02-23T09:29:37.500Z",
+        "azimuth_deg": 75.5,
+        "altitude_deg": -28.67,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00063",
+      "species_id": "spc_0010",
+      "media_id": "med_00031",
+      "detected_at": "2026-02-23T09:29:24.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.869,
+        "bbox": [
+          0.252,
+          0.387,
+          0.445,
+          0.286
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:29:24.000Z",
+        "temp_c": 23.4,
+        "humidity_pct": 69,
+        "cloud_cover_pct": 28,
+        "precip_mm": 0,
+        "wind_kph": 8.6,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2026-02-23T09:29:24.000Z",
+        "azimuth_deg": 75.46,
+        "altitude_deg": -28.71,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00064",
+      "species_id": "spc_0007",
+      "media_id": "med_00031",
+      "detected_at": "2026-02-23T09:29:24.500Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.921,
+        "bbox": [
+          0.148,
+          0.085,
+          0.276,
+          0.315
+        ]
+      },
+      "weather": {
+        "at": "2026-02-23T09:29:24.500Z",
+        "temp_c": 19.6,
+        "humidity_pct": 39,
+        "cloud_cover_pct": 1,
+        "precip_mm": 0,
+        "wind_kph": 5.1,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2026-02-23T09:29:24.500Z",
+        "azimuth_deg": 75.46,
+        "altitude_deg": -28.71,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2026-02-23T12:08:37.249Z",
+          "end": "2026-02-23T12:44:57.686Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-02-23T22:19:47.175Z",
+          "end": "2026-02-23T22:56:07.612Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00065",
+      "species_id": "spc_0002",
+      "media_id": "med_00032",
+      "detected_at": "2025-04-23T12:08:00.000Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "detection": {
+        "species_id": "spc_0002",
+        "confidence": 0.975,
+        "bbox": [
+          0.346,
+          0.064,
+          0.182,
+          0.284
+        ]
+      },
+      "weather": {
+        "at": "2025-04-23T12:08:00.000Z",
+        "temp_c": 12.2,
+        "humidity_pct": 65,
+        "cloud_cover_pct": 79,
+        "precip_mm": 0.48,
+        "wind_kph": 13.9,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-04-23T12:08:00.000Z",
+        "azimuth_deg": 89.6,
+        "altitude_deg": 17.96,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-04-23T10:25:46.261Z",
+          "end": "2025-04-23T11:01:48.966Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-04-23T23:32:02.804Z",
+          "end": "2025-04-24T00:08:05.510Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00066",
+      "species_id": "spc_0015",
+      "media_id": "med_00033",
+      "detected_at": "2025-04-23T12:09:26.000Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "detection": {
+        "species_id": "spc_0015",
+        "confidence": 0.757,
+        "bbox": [
+          0.353,
+          0.083,
+          0.383,
+          0.354
+        ]
+      },
+      "weather": {
+        "at": "2025-04-23T12:09:26.000Z",
+        "temp_c": 15.5,
+        "humidity_pct": 70,
+        "cloud_cover_pct": 83,
+        "precip_mm": 0.64,
+        "wind_kph": 12.4,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-04-23T12:09:26.000Z",
+        "azimuth_deg": 89.85,
+        "altitude_deg": 18.22,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-04-23T10:25:46.261Z",
+          "end": "2025-04-23T11:01:48.966Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-04-23T23:32:02.804Z",
+          "end": "2025-04-24T00:08:05.510Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00067",
+      "species_id": "spc_0016",
+      "media_id": "med_00033",
+      "detected_at": "2025-04-23T12:09:26.500Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.742,
+        "bbox": [
+          0.221,
+          0.304,
+          0.371,
+          0.29
+        ]
+      },
+      "weather": {
+        "at": "2025-04-23T12:09:26.500Z",
+        "temp_c": 24.9,
+        "humidity_pct": 53,
+        "cloud_cover_pct": 11,
+        "precip_mm": 0,
+        "wind_kph": 11.8,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-04-23T12:09:26.500Z",
+        "azimuth_deg": 89.85,
+        "altitude_deg": 18.22,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-04-23T10:25:46.261Z",
+          "end": "2025-04-23T11:01:48.966Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-04-23T23:32:02.804Z",
+          "end": "2025-04-24T00:08:05.510Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00068",
+      "species_id": "spc_0001",
+      "media_id": "med_00033",
+      "detected_at": "2025-04-23T12:09:27.000Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "detection": {
+        "species_id": "spc_0001",
+        "confidence": 0.896,
+        "bbox": [
+          0.233,
+          0.321,
+          0.155,
+          0.412
+        ]
+      },
+      "weather": {
+        "at": "2025-04-23T12:09:27.000Z",
+        "temp_c": 16,
+        "humidity_pct": 47,
+        "cloud_cover_pct": 26,
+        "precip_mm": 0,
+        "wind_kph": 11.4,
+        "condition": "partly_cloudy"
+      },
+      "sun": {
+        "at": "2025-04-23T12:09:27.000Z",
+        "azimuth_deg": 89.85,
+        "altitude_deg": 18.22,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-04-23T10:25:46.261Z",
+          "end": "2025-04-23T11:01:48.966Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-04-23T23:32:02.804Z",
+          "end": "2025-04-24T00:08:05.510Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00069",
+      "species_id": "spc_0010",
+      "media_id": "med_00034",
+      "detected_at": "2025-06-23T10:51:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0010",
+        "confidence": 0.814,
+        "bbox": [
+          0.216,
+          0.441,
+          0.313,
+          0.44
+        ]
+      },
+      "weather": {
+        "at": "2025-06-23T10:51:00.000Z",
+        "temp_c": 12.9,
+        "humidity_pct": 90,
+        "cloud_cover_pct": 97,
+        "precip_mm": 6.52,
+        "wind_kph": 13.5,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-06-23T10:51:00.000Z",
+        "azimuth_deg": 68,
+        "altitude_deg": 10.99,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-06-23T09:41:22.918Z",
+          "end": "2025-06-23T10:21:43.415Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-06-24T00:20:19.858Z",
+          "end": "2025-06-24T01:00:40.354Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00070",
+      "species_id": "spc_0016",
+      "media_id": "med_00035",
+      "detected_at": "2025-06-23T10:55:03.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0016",
+        "confidence": 0.934,
+        "bbox": [
+          0.081,
+          0.15,
+          0.314,
+          0.18
+        ]
+      },
+      "weather": {
+        "at": "2025-06-23T10:55:03.000Z",
+        "temp_c": 23,
+        "humidity_pct": 37,
+        "cloud_cover_pct": 13,
+        "precip_mm": 0,
+        "wind_kph": 4.6,
+        "condition": "clear"
+      },
+      "sun": {
+        "at": "2025-06-23T10:55:03.000Z",
+        "azimuth_deg": 68.65,
+        "altitude_deg": 11.67,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-06-23T09:41:22.918Z",
+          "end": "2025-06-23T10:21:43.415Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-06-24T00:20:19.858Z",
+          "end": "2025-06-24T01:00:40.354Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00071",
+      "species_id": "spc_0007",
+      "media_id": "med_00035",
+      "detected_at": "2025-06-23T10:55:03.500Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0007",
+        "confidence": 0.774,
+        "bbox": [
+          0.108,
+          0.26,
+          0.412,
+          0.17
+        ]
+      },
+      "weather": {
+        "at": "2025-06-23T10:55:03.500Z",
+        "temp_c": 9.4,
+        "humidity_pct": 94,
+        "cloud_cover_pct": 97,
+        "precip_mm": 0.76,
+        "wind_kph": 5.5,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-06-23T10:55:03.500Z",
+        "azimuth_deg": 68.65,
+        "altitude_deg": 11.67,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-06-23T09:41:22.918Z",
+          "end": "2025-06-23T10:21:43.415Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-06-24T00:20:19.858Z",
+          "end": "2025-06-24T01:00:40.354Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00072",
+      "species_id": "spc_0008",
+      "media_id": "med_00036",
+      "detected_at": "2025-06-23T10:53:04.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "detection": {
+        "species_id": "spc_0008",
+        "confidence": 0.76,
+        "bbox": [
+          0.256,
+          0.294,
+          0.282,
+          0.401
+        ]
+      },
+      "weather": {
+        "at": "2025-06-23T10:53:04.000Z",
+        "temp_c": 9.3,
+        "humidity_pct": 99,
+        "cloud_cover_pct": 93,
+        "precip_mm": 0.6,
+        "wind_kph": 1.9,
+        "condition": "fog"
+      },
+      "sun": {
+        "at": "2025-06-23T10:53:04.000Z",
+        "azimuth_deg": 68.33,
+        "altitude_deg": 11.33,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-06-23T09:41:22.918Z",
+          "end": "2025-06-23T10:21:43.415Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-06-24T00:20:19.858Z",
+          "end": "2025-06-24T01:00:40.354Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00073",
+      "species_id": "spc_0012",
+      "media_id": "med_00037",
+      "detected_at": "2025-07-23T13:52:00.000Z",
+      "location": {
+        "id": "loc_creekside",
+        "name": "Creekside",
+        "lat": 43.6541,
+        "lon": -79.3851,
+        "elevation_m": 134,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 12,
+        "terrain_aspect_deg": 80
+      },
+      "detection": {
+        "species_id": "spc_0012",
+        "confidence": 0.799,
+        "bbox": [
+          0.078,
+          0.414,
+          0.253,
+          0.393
+        ]
+      },
+      "weather": {
+        "at": "2025-07-23T13:52:00.000Z",
+        "temp_c": 12.4,
+        "humidity_pct": 83,
+        "cloud_cover_pct": 97,
+        "precip_mm": 2.68,
+        "wind_kph": 18.5,
+        "condition": "rain"
+      },
+      "sun": {
+        "at": "2025-07-23T13:52:00.000Z",
+        "azimuth_deg": 100.67,
+        "altitude_deg": 40.14,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-07-23T10:01:57.601Z",
+          "end": "2025-07-23T10:40:29.713Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-07-24T00:09:48.988Z",
+          "end": "2025-07-24T00:48:21.099Z"
+        }
+      },
+      "computed_shade_level": 3
+    },
+    {
+      "id": "sig_00074",
+      "species_id": "spc_0003",
+      "media_id": "med_00042",
+      "detected_at": "2026-04-02T17:18:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "detection": {
+        "species_id": "spc_0003",
+        "confidence": 0.924,
+        "bbox": [
+          0.131,
+          0.373,
+          0.318,
+          0.401
+        ]
+      },
+      "weather": {
+        "at": "2026-04-02T17:18:00.000Z",
+        "temp_c": 10.2,
+        "humidity_pct": 82,
+        "cloud_cover_pct": 99,
+        "precip_mm": 0.85,
+        "wind_kph": 13.7,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2026-04-02T17:18:00.000Z",
+        "azimuth_deg": 178.6,
+        "altitude_deg": 51.29,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2026-04-02T11:01:37.209Z",
+          "end": "2026-04-02T11:36:33.356Z"
+        },
+        "golden_hour_pm": {
+          "start": "2026-04-02T23:07:57.814Z",
+          "end": "2026-04-02T23:42:53.962Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00075",
+      "species_id": "spc_0005",
+      "media_id": "med_00043",
+      "detected_at": "2025-12-29T10:45:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "detection": {
+        "species_id": "spc_0005",
+        "confidence": 0.84,
+        "bbox": [
+          0.346,
+          0.275,
+          0.218,
+          0.316
+        ]
+      },
+      "weather": {
+        "at": "2025-12-29T10:45:00.000Z",
+        "temp_c": 18.9,
+        "humidity_pct": 61,
+        "cloud_cover_pct": 86,
+        "precip_mm": 0.7,
+        "wind_kph": 11.6,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-12-29T10:45:00.000Z",
+        "azimuth_deg": 101.77,
+        "altitude_deg": -21.9,
+        "phase": "night",
+        "golden_hour_am": {
+          "start": "2025-12-29T12:55:28.559Z",
+          "end": "2025-12-29T13:38:49.463Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-12-29T21:02:53.389Z",
+          "end": "2025-12-29T21:46:14.294Z"
+        }
+      },
+      "computed_shade_level": 4
+    },
+    {
+      "id": "sig_00076",
+      "species_id": "spc_0006",
+      "media_id": "med_00044",
+      "detected_at": "2025-07-08T11:04:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "detection": {
+        "species_id": "spc_0006",
+        "confidence": 0.917,
+        "bbox": [
+          0.118,
+          0.098,
+          0.287,
+          0.315
+        ]
+      },
+      "weather": {
+        "at": "2025-07-08T11:04:00.000Z",
+        "temp_c": 16.4,
+        "humidity_pct": 70,
+        "cloud_cover_pct": 97,
+        "precip_mm": 0.94,
+        "wind_kph": 15.7,
+        "condition": "overcast"
+      },
+      "sun": {
+        "at": "2025-07-08T11:04:00.000Z",
+        "azimuth_deg": 70.33,
+        "altitude_deg": 12.04,
+        "phase": "midday",
+        "golden_hour_am": {
+          "start": "2025-07-08T09:48:59.103Z",
+          "end": "2025-07-08T10:28:45.103Z"
+        },
+        "golden_hour_pm": {
+          "start": "2025-07-09T00:18:44.200Z",
+          "end": "2025-07-09T00:58:30.200Z"
+        }
+      },
+      "computed_shade_level": 4
+    }
+  ]
+}

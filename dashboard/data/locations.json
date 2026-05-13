@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "loc_back_field",
+      "name": "Back Field",
+      "lat": 43.6532,
+      "lon": -79.3832,
+      "elevation_m": 142,
+      "canopy_hint": "open",
+      "terrain_slope_deg": 3,
+      "terrain_aspect_deg": 195
+    },
+    {
+      "id": "loc_creekside",
+      "name": "Creekside",
+      "lat": 43.6541,
+      "lon": -79.3851,
+      "elevation_m": 134,
+      "canopy_hint": "dappled",
+      "terrain_slope_deg": 12,
+      "terrain_aspect_deg": 80
+    },
+    {
+      "id": "loc_cedar_grove",
+      "name": "Cedar Grove",
+      "lat": 43.6519,
+      "lon": -79.3848,
+      "elevation_m": 138,
+      "canopy_hint": "closed",
+      "terrain_slope_deg": 6,
+      "terrain_aspect_deg": 10
+    },
+    {
+      "id": "loc_north_meadow",
+      "name": "North Meadow",
+      "lat": 43.6557,
+      "lon": -79.3820,
+      "elevation_m": 145,
+      "canopy_hint": "open",
+      "terrain_slope_deg": 2,
+      "terrain_aspect_deg": 180
+    },
+    {
+      "id": "loc_pine_stand",
+      "name": "Pine Stand",
+      "lat": 43.6528,
+      "lon": -79.3870,
+      "elevation_m": 148,
+      "canopy_hint": "closed",
+      "terrain_slope_deg": 4,
+      "terrain_aspect_deg": 270
+    },
+    {
+      "id": "loc_old_wall",
+      "name": "Old Stone Wall",
+      "lat": 43.6537,
+      "lon": -79.3812,
+      "elevation_m": 141,
+      "canopy_hint": "sparse",
+      "terrain_slope_deg": 1,
+      "terrain_aspect_deg": 180
+    },
+    {
+      "id": "loc_pond_edge",
+      "name": "Pond Edge",
+      "lat": 43.6549,
+      "lon": -79.3839,
+      "elevation_m": 132,
+      "canopy_hint": "sparse",
+      "terrain_slope_deg": 8,
+      "terrain_aspect_deg": 160
+    },
+    {
+      "id": "loc_greenhouse_path",
+      "name": "Greenhouse Path",
+      "lat": 43.6534,
+      "lon": -79.3823,
+      "elevation_m": 143,
+      "canopy_hint": "dappled",
+      "terrain_slope_deg": 2,
+      "terrain_aspect_deg": 220
+    }
+  ]
+}

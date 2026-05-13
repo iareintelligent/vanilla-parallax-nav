@@ -1,0 +1,812 @@
+{
+  "items": [
+    {
+      "id": "med_00001",
+      "kind": "video_slice",
+      "uri": "tile://med_00001?palette=sparse&seed=1.v",
+      "thumb_uri": "tile://med_00001?palette=sparse&seed=1.t",
+      "captured_at": "2026-05-05T14:46:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00001",
+      "duration_s": 4.5
+    },
+    {
+      "id": "med_00002",
+      "kind": "video_slice",
+      "uri": "tile://med_00002?palette=dappled&seed=2.v",
+      "thumb_uri": "tile://med_00002?palette=dappled&seed=2.t",
+      "captured_at": "2025-11-17T18:44:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00002",
+      "duration_s": 8.5
+    },
+    {
+      "id": "med_00003",
+      "kind": "video_slice",
+      "uri": "tile://med_00003?palette=dappled&seed=3.v",
+      "thumb_uri": "tile://med_00003?palette=dappled&seed=3.t",
+      "captured_at": "2025-11-17T18:46:01.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00002",
+      "duration_s": 3.1
+    },
+    {
+      "id": "med_00004",
+      "kind": "screenshot",
+      "uri": "tile://med_00004?palette=dappled&seed=4.s",
+      "thumb_uri": "tile://med_00004?palette=dappled&seed=4.t",
+      "captured_at": "2025-11-17T18:45:54.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00002"
+    },
+    {
+      "id": "med_00005",
+      "kind": "screenshot",
+      "uri": "tile://med_00005?palette=dappled&seed=5.s",
+      "thumb_uri": "tile://med_00005?palette=dappled&seed=5.t",
+      "captured_at": "2025-11-17T18:45:51.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00002"
+    },
+    {
+      "id": "med_00006",
+      "kind": "screenshot",
+      "uri": "tile://med_00006?palette=open&seed=6.s",
+      "thumb_uri": "tile://med_00006?palette=open&seed=6.t",
+      "captured_at": "2025-12-01T15:07:00.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00003"
+    },
+    {
+      "id": "med_00007",
+      "kind": "video_slice",
+      "uri": "tile://med_00007?palette=open&seed=7.v",
+      "thumb_uri": "tile://med_00007?palette=open&seed=7.t",
+      "captured_at": "2025-12-01T15:08:15.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00003",
+      "duration_s": 6.4
+    },
+    {
+      "id": "med_00008",
+      "kind": "video_slice",
+      "uri": "tile://med_00008?palette=open&seed=8.v",
+      "thumb_uri": "tile://med_00008?palette=open&seed=8.t",
+      "captured_at": "2025-12-01T15:10:34.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00003",
+      "duration_s": 8.3
+    },
+    {
+      "id": "med_00009",
+      "kind": "video_slice",
+      "uri": "tile://med_00009?palette=open&seed=9.v",
+      "thumb_uri": "tile://med_00009?palette=open&seed=9.t",
+      "captured_at": "2025-12-01T15:09:42.000Z",
+      "location": {
+        "id": "loc_north_meadow",
+        "name": "North Meadow",
+        "lat": 43.6557,
+        "lon": -79.382,
+        "elevation_m": 145,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00003",
+      "duration_s": 4.5
+    },
+    {
+      "id": "med_00010",
+      "kind": "screenshot",
+      "uri": "tile://med_00010?palette=dappled&seed=10.s",
+      "thumb_uri": "tile://med_00010?palette=dappled&seed=10.t",
+      "captured_at": "2025-08-15T15:59:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00004"
+    },
+    {
+      "id": "med_00011",
+      "kind": "screenshot",
+      "uri": "tile://med_00011?palette=dappled&seed=11.s",
+      "thumb_uri": "tile://med_00011?palette=dappled&seed=11.t",
+      "captured_at": "2025-08-15T16:02:28.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00004"
+    },
+    {
+      "id": "med_00012",
+      "kind": "screenshot",
+      "uri": "tile://med_00012?palette=dappled&seed=12.s",
+      "thumb_uri": "tile://med_00012?palette=dappled&seed=12.t",
+      "captured_at": "2025-08-15T16:03:18.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00004"
+    },
+    {
+      "id": "med_00013",
+      "kind": "screenshot",
+      "uri": "tile://med_00013?palette=dappled&seed=13.s",
+      "thumb_uri": "tile://med_00013?palette=dappled&seed=13.t",
+      "captured_at": "2025-08-15T16:01:03.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00004"
+    },
+    {
+      "id": "med_00014",
+      "kind": "video_slice",
+      "uri": "tile://med_00014?palette=dappled&seed=14.v",
+      "thumb_uri": "tile://med_00014?palette=dappled&seed=14.t",
+      "captured_at": "2026-01-12T07:37:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00005",
+      "duration_s": 8.2
+    },
+    {
+      "id": "med_00015",
+      "kind": "screenshot",
+      "uri": "tile://med_00015?palette=dappled&seed=15.s",
+      "thumb_uri": "tile://med_00015?palette=dappled&seed=15.t",
+      "captured_at": "2026-01-12T07:40:40.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00005"
+    },
+    {
+      "id": "med_00016",
+      "kind": "screenshot",
+      "uri": "tile://med_00016?palette=sparse&seed=16.s",
+      "thumb_uri": "tile://med_00016?palette=sparse&seed=16.t",
+      "captured_at": "2026-02-26T14:31:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00006"
+    },
+    {
+      "id": "med_00017",
+      "kind": "video_slice",
+      "uri": "tile://med_00017?palette=sparse&seed=17.v",
+      "thumb_uri": "tile://med_00017?palette=sparse&seed=17.t",
+      "captured_at": "2026-02-26T14:34:06.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00006",
+      "duration_s": 5.3
+    },
+    {
+      "id": "med_00018",
+      "kind": "video_slice",
+      "uri": "tile://med_00018?palette=closed&seed=18.v",
+      "thumb_uri": "tile://med_00018?palette=closed&seed=18.t",
+      "captured_at": "2026-04-05T11:43:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00007",
+      "duration_s": 4.4
+    },
+    {
+      "id": "med_00019",
+      "kind": "screenshot",
+      "uri": "tile://med_00019?palette=closed&seed=19.s",
+      "thumb_uri": "tile://med_00019?palette=closed&seed=19.t",
+      "captured_at": "2026-04-05T11:46:12.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00007"
+    },
+    {
+      "id": "med_00020",
+      "kind": "video_slice",
+      "uri": "tile://med_00020?palette=closed&seed=20.v",
+      "thumb_uri": "tile://med_00020?palette=closed&seed=20.t",
+      "captured_at": "2026-04-05T11:44:36.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00007",
+      "duration_s": 7.5
+    },
+    {
+      "id": "med_00021",
+      "kind": "video_slice",
+      "uri": "tile://med_00021?palette=closed&seed=21.v",
+      "thumb_uri": "tile://med_00021?palette=closed&seed=21.t",
+      "captured_at": "2026-04-05T11:55:24.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00007",
+      "duration_s": 6.2
+    },
+    {
+      "id": "med_00022",
+      "kind": "screenshot",
+      "uri": "tile://med_00022?palette=sparse&seed=22.s",
+      "thumb_uri": "tile://med_00022?palette=sparse&seed=22.t",
+      "captured_at": "2025-12-10T10:25:00.000Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "job_id": "job_00008"
+    },
+    {
+      "id": "med_00023",
+      "kind": "screenshot",
+      "uri": "tile://med_00023?palette=sparse&seed=23.s",
+      "thumb_uri": "tile://med_00023?palette=sparse&seed=23.t",
+      "captured_at": "2025-12-10T10:28:49.000Z",
+      "location": {
+        "id": "loc_pond_edge",
+        "name": "Pond Edge",
+        "lat": 43.6549,
+        "lon": -79.3839,
+        "elevation_m": 132,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 8,
+        "terrain_aspect_deg": 160
+      },
+      "job_id": "job_00008"
+    },
+    {
+      "id": "med_00024",
+      "kind": "screenshot",
+      "uri": "tile://med_00024?palette=sparse&seed=24.s",
+      "thumb_uri": "tile://med_00024?palette=sparse&seed=24.t",
+      "captured_at": "2026-01-27T15:32:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00009"
+    },
+    {
+      "id": "med_00025",
+      "kind": "screenshot",
+      "uri": "tile://med_00025?palette=closed&seed=25.s",
+      "thumb_uri": "tile://med_00025?palette=closed&seed=25.t",
+      "captured_at": "2025-03-22T07:07:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00010"
+    },
+    {
+      "id": "med_00026",
+      "kind": "video_slice",
+      "uri": "tile://med_00026?palette=closed&seed=26.v",
+      "thumb_uri": "tile://med_00026?palette=closed&seed=26.t",
+      "captured_at": "2025-03-22T07:08:38.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00010",
+      "duration_s": 2.9
+    },
+    {
+      "id": "med_00027",
+      "kind": "video_slice",
+      "uri": "tile://med_00027?palette=dappled&seed=27.v",
+      "thumb_uri": "tile://med_00027?palette=dappled&seed=27.t",
+      "captured_at": "2026-01-18T11:30:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00011",
+      "duration_s": 4.9
+    },
+    {
+      "id": "med_00028",
+      "kind": "screenshot",
+      "uri": "tile://med_00028?palette=closed&seed=28.s",
+      "thumb_uri": "tile://med_00028?palette=closed&seed=28.t",
+      "captured_at": "2026-01-03T16:25:00.000Z",
+      "location": {
+        "id": "loc_cedar_grove",
+        "name": "Cedar Grove",
+        "lat": 43.6519,
+        "lon": -79.3848,
+        "elevation_m": 138,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 6,
+        "terrain_aspect_deg": 10
+      },
+      "job_id": "job_00012"
+    },
+    {
+      "id": "med_00029",
+      "kind": "screenshot",
+      "uri": "tile://med_00029?palette=sparse&seed=29.s",
+      "thumb_uri": "tile://med_00029?palette=sparse&seed=29.t",
+      "captured_at": "2026-02-23T09:28:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00013"
+    },
+    {
+      "id": "med_00030",
+      "kind": "screenshot",
+      "uri": "tile://med_00030?palette=sparse&seed=30.s",
+      "thumb_uri": "tile://med_00030?palette=sparse&seed=30.t",
+      "captured_at": "2026-02-23T09:29:37.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00013"
+    },
+    {
+      "id": "med_00031",
+      "kind": "screenshot",
+      "uri": "tile://med_00031?palette=sparse&seed=31.s",
+      "thumb_uri": "tile://med_00031?palette=sparse&seed=31.t",
+      "captured_at": "2026-02-23T09:29:24.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00013"
+    },
+    {
+      "id": "med_00032",
+      "kind": "video_slice",
+      "uri": "tile://med_00032?palette=open&seed=32.v",
+      "thumb_uri": "tile://med_00032?palette=open&seed=32.t",
+      "captured_at": "2025-04-23T12:08:00.000Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "job_id": "job_00014",
+      "duration_s": 5.4
+    },
+    {
+      "id": "med_00033",
+      "kind": "screenshot",
+      "uri": "tile://med_00033?palette=open&seed=33.s",
+      "thumb_uri": "tile://med_00033?palette=open&seed=33.t",
+      "captured_at": "2025-04-23T12:09:26.000Z",
+      "location": {
+        "id": "loc_back_field",
+        "name": "Back Field",
+        "lat": 43.6532,
+        "lon": -79.3832,
+        "elevation_m": 142,
+        "canopy_hint": "open",
+        "terrain_slope_deg": 3,
+        "terrain_aspect_deg": 195
+      },
+      "job_id": "job_00014"
+    },
+    {
+      "id": "med_00034",
+      "kind": "screenshot",
+      "uri": "tile://med_00034?palette=dappled&seed=34.s",
+      "thumb_uri": "tile://med_00034?palette=dappled&seed=34.t",
+      "captured_at": "2025-06-23T10:51:00.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00015"
+    },
+    {
+      "id": "med_00035",
+      "kind": "screenshot",
+      "uri": "tile://med_00035?palette=dappled&seed=35.s",
+      "thumb_uri": "tile://med_00035?palette=dappled&seed=35.t",
+      "captured_at": "2025-06-23T10:55:03.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00015"
+    },
+    {
+      "id": "med_00036",
+      "kind": "screenshot",
+      "uri": "tile://med_00036?palette=dappled&seed=36.s",
+      "thumb_uri": "tile://med_00036?palette=dappled&seed=36.t",
+      "captured_at": "2025-06-23T10:53:04.000Z",
+      "location": {
+        "id": "loc_greenhouse_path",
+        "name": "Greenhouse Path",
+        "lat": 43.6534,
+        "lon": -79.3823,
+        "elevation_m": 143,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 2,
+        "terrain_aspect_deg": 220
+      },
+      "job_id": "job_00015"
+    },
+    {
+      "id": "med_00037",
+      "kind": "screenshot",
+      "uri": "tile://med_00037?palette=dappled&seed=37.s",
+      "thumb_uri": "tile://med_00037?palette=dappled&seed=37.t",
+      "captured_at": "2025-07-23T13:52:00.000Z",
+      "location": {
+        "id": "loc_creekside",
+        "name": "Creekside",
+        "lat": 43.6541,
+        "lon": -79.3851,
+        "elevation_m": 134,
+        "canopy_hint": "dappled",
+        "terrain_slope_deg": 12,
+        "terrain_aspect_deg": 80
+      },
+      "job_id": "job_00016"
+    },
+    {
+      "id": "med_00038",
+      "kind": "screenshot",
+      "uri": "tile://med_00038?palette=sparse&seed=38.s",
+      "thumb_uri": "tile://med_00038?palette=sparse&seed=38.t",
+      "captured_at": "2026-05-13T17:58:00.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00017"
+    },
+    {
+      "id": "med_00039",
+      "kind": "video_slice",
+      "uri": "tile://med_00039?palette=sparse&seed=39.v",
+      "thumb_uri": "tile://med_00039?palette=sparse&seed=39.t",
+      "captured_at": "2026-05-13T17:58:08.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00017",
+      "duration_s": 2.6
+    },
+    {
+      "id": "med_00040",
+      "kind": "screenshot",
+      "uri": "tile://med_00040?palette=sparse&seed=40.s",
+      "thumb_uri": "tile://med_00040?palette=sparse&seed=40.t",
+      "captured_at": "2026-05-13T17:58:45.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00018"
+    },
+    {
+      "id": "med_00041",
+      "kind": "video_slice",
+      "uri": "tile://med_00041?palette=sparse&seed=41.v",
+      "thumb_uri": "tile://med_00041?palette=sparse&seed=41.t",
+      "captured_at": "2026-05-13T17:58:53.000Z",
+      "location": {
+        "id": "loc_old_wall",
+        "name": "Old Stone Wall",
+        "lat": 43.6537,
+        "lon": -79.3812,
+        "elevation_m": 141,
+        "canopy_hint": "sparse",
+        "terrain_slope_deg": 1,
+        "terrain_aspect_deg": 180
+      },
+      "job_id": "job_00018",
+      "duration_s": 8.6
+    },
+    {
+      "id": "med_00042",
+      "kind": "screenshot",
+      "uri": "tile://med_00042?palette=closed&seed=42.s",
+      "thumb_uri": "tile://med_00042?palette=closed&seed=42.t",
+      "captured_at": "2026-04-02T17:18:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "job_id": "job_00019"
+    },
+    {
+      "id": "med_00043",
+      "kind": "screenshot",
+      "uri": "tile://med_00043?palette=closed&seed=43.s",
+      "thumb_uri": "tile://med_00043?palette=closed&seed=43.t",
+      "captured_at": "2025-12-29T10:45:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "job_id": "job_00020"
+    },
+    {
+      "id": "med_00044",
+      "kind": "screenshot",
+      "uri": "tile://med_00044?palette=closed&seed=44.s",
+      "thumb_uri": "tile://med_00044?palette=closed&seed=44.t",
+      "captured_at": "2025-07-08T11:04:00.000Z",
+      "location": {
+        "id": "loc_pine_stand",
+        "name": "Pine Stand",
+        "lat": 43.6528,
+        "lon": -79.387,
+        "elevation_m": 148,
+        "canopy_hint": "closed",
+        "terrain_slope_deg": 4,
+        "terrain_aspect_deg": 270
+      },
+      "job_id": "job_00021"
+    }
+  ]
+}

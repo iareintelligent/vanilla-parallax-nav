@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg-0);
+  color: var(--ink-0);
+  font-family: var(--font-sans);
+  font-size: var(--step-3);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg, video { display: block; max-width: 100%; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font-family: inherit; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: 56px 1fr;
+  height: 100vh;
+}
+.app-shell > header { grid-column: 1 / -1; }
+.app-shell > aside  { grid-row: 2 / 3;  overflow: auto; border-right: 1px solid var(--line); }
+.app-shell > main   { grid-row: 2 / 3; overflow: auto; }
+
+header.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: 0 var(--space-5);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-1);
+}
+.topbar .brand {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--step-4);
+  letter-spacing: .2px;
+}
+.topbar .brand small {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  color: var(--ink-2);
+  margin-left: var(--space-2);
+}
+.topbar nav {
+  display: flex;
+  gap: var(--space-4);
+  margin-left: var(--space-6);
+}
+.topbar nav a {
+  color: var(--ink-1);
+  font-family: var(--font-mono);
+  font-size: var(--step-2);
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+.topbar nav a.active { color: var(--ink-0); border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+.topbar .spacer { flex: 1; }
+.topbar .session-pill {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+main.content { padding: var(--space-5); }
+.page-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: var(--step-5);
+  margin: 0 0 var(--space-4) 0;
+}
+.grid { display: grid; gap: var(--space-4); }
+.stack { display: flex; flex-direction: column; gap: var(--space-3); }
+.cluster { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.row { display: flex; align-items: center; gap: var(--space-3); }
+.muted { color: var(--ink-2); }
+.mono { font-family: var(--font-mono); }
+.serif { font-family: var(--font-serif); }

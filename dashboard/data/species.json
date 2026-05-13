@@ -1,0 +1,388 @@
+{
+  "items": [
+    {
+      "id": "spc_0001",
+      "dex_number": 1,
+      "common_name": "White Trillium",
+      "latin_name": "Trillium grandiflorum",
+      "type": [
+        "flowering",
+        "foliage"
+      ],
+      "rarity": "rare",
+      "shade_tolerance": 3,
+      "preferred_substrate": [
+        "leaf litter",
+        "rich loam"
+      ],
+      "bloom_window": {
+        "start_doy": 110,
+        "end_doy": 150
+      },
+      "height_range_cm": [
+        20,
+        45
+      ],
+      "hero_media_id": "med_00033",
+      "first_seen_at": "2025-04-23T12:09:27.000Z",
+      "last_seen_at": "2025-04-23T12:09:27.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0002",
+      "dex_number": 2,
+      "common_name": "Wood Anemone",
+      "latin_name": "Anemone quinquefolia",
+      "type": [
+        "flowering"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 3,
+      "preferred_substrate": [
+        "leaf litter"
+      ],
+      "bloom_window": {
+        "start_doy": 105,
+        "end_doy": 145
+      },
+      "height_range_cm": [
+        10,
+        20
+      ],
+      "hero_media_id": "med_00032",
+      "first_seen_at": "2025-04-23T12:08:00.000Z",
+      "last_seen_at": "2025-04-23T12:08:00.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0003",
+      "dex_number": 3,
+      "common_name": "Common Milkweed",
+      "latin_name": "Asclepias syriaca",
+      "type": [
+        "flowering"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 1,
+      "preferred_substrate": [
+        "sandy loam",
+        "disturbed soil"
+      ],
+      "bloom_window": {
+        "start_doy": 165,
+        "end_doy": 220
+      },
+      "height_range_cm": [
+        90,
+        160
+      ],
+      "hero_media_id": "med_00042",
+      "first_seen_at": "2026-04-02T17:18:00.000Z",
+      "last_seen_at": "2026-04-02T17:18:00.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0004",
+      "dex_number": 4,
+      "common_name": "Wild Bergamot",
+      "latin_name": "Monarda fistulosa",
+      "type": [
+        "flowering"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 1,
+      "preferred_substrate": [
+        "loam"
+      ],
+      "bloom_window": {
+        "start_doy": 180,
+        "end_doy": 235
+      },
+      "height_range_cm": [
+        60,
+        120
+      ],
+      "hero_media_id": "med_00013",
+      "first_seen_at": "2025-08-15T16:01:03.000Z",
+      "last_seen_at": "2025-08-15T16:03:18.500Z",
+      "sighting_count": 2
+    },
+    {
+      "id": "spc_0005",
+      "dex_number": 5,
+      "common_name": "Cardinal Flower",
+      "latin_name": "Lobelia cardinalis",
+      "type": [
+        "flowering"
+      ],
+      "rarity": "rare",
+      "shade_tolerance": 2,
+      "preferred_substrate": [
+        "wet loam",
+        "stream margin"
+      ],
+      "bloom_window": {
+        "start_doy": 200,
+        "end_doy": 255
+      },
+      "height_range_cm": [
+        60,
+        120
+      ],
+      "hero_media_id": "med_00043",
+      "first_seen_at": "2025-12-29T10:45:00.000Z",
+      "last_seen_at": "2025-12-29T10:45:00.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0006",
+      "dex_number": 6,
+      "common_name": "Canada Goldenrod",
+      "latin_name": "Solidago canadensis",
+      "type": [
+        "flowering",
+        "foliage"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 1,
+      "preferred_substrate": [
+        "loam",
+        "disturbed soil"
+      ],
+      "bloom_window": {
+        "start_doy": 213,
+        "end_doy": 288
+      },
+      "height_range_cm": [
+        60,
+        150
+      ],
+      "hero_media_id": "med_00044",
+      "first_seen_at": "2025-07-08T11:04:00.000Z",
+      "last_seen_at": "2025-07-08T11:04:00.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0007",
+      "dex_number": 7,
+      "common_name": "Ostrich Fern",
+      "latin_name": "Matteuccia struthiopteris",
+      "type": [
+        "foliage"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 4,
+      "preferred_substrate": [
+        "rich moist loam"
+      ],
+      "height_range_cm": [
+        90,
+        180
+      ],
+      "hero_media_id": "med_00025",
+      "first_seen_at": "2025-03-22T07:07:01.000Z",
+      "last_seen_at": "2026-02-23T09:29:24.500Z",
+      "sighting_count": 7
+    },
+    {
+      "id": "spc_0008",
+      "dex_number": 8,
+      "common_name": "Sugar Maple Sapling",
+      "latin_name": "Acer saccharum",
+      "type": [
+        "foliage"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 4,
+      "preferred_substrate": [
+        "loam"
+      ],
+      "height_range_cm": [
+        40,
+        300
+      ],
+      "hero_media_id": "med_00026",
+      "first_seen_at": "2025-03-22T07:08:38.000Z",
+      "last_seen_at": "2026-05-05T14:46:00.000Z",
+      "sighting_count": 10
+    },
+    {
+      "id": "spc_0009",
+      "dex_number": 9,
+      "common_name": "Chanterelle",
+      "latin_name": "Cantharellus cibarius",
+      "type": [
+        "fungus"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 4,
+      "preferred_substrate": [
+        "leaf litter under oak/conifer"
+      ],
+      "height_range_cm": [
+        4,
+        12
+      ],
+      "hero_media_id": "med_00005",
+      "first_seen_at": "2025-11-17T18:45:52.000Z",
+      "last_seen_at": "2025-11-17T18:45:52.000Z",
+      "sighting_count": 1
+    },
+    {
+      "id": "spc_0010",
+      "dex_number": 10,
+      "common_name": "Turkey Tail",
+      "latin_name": "Trametes versicolor",
+      "type": [
+        "fungus"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 4,
+      "preferred_substrate": [
+        "decaying hardwood"
+      ],
+      "height_range_cm": [
+        2,
+        8
+      ],
+      "hero_media_id": "med_00025",
+      "first_seen_at": "2025-03-22T07:07:00.000Z",
+      "last_seen_at": "2026-04-05T11:55:24.000Z",
+      "sighting_count": 10
+    },
+    {
+      "id": "spc_0011",
+      "dex_number": 11,
+      "common_name": "Lion's Mane",
+      "latin_name": "Hericium erinaceus",
+      "type": [
+        "fungus"
+      ],
+      "rarity": "legendary",
+      "shade_tolerance": 4,
+      "preferred_substrate": [
+        "wounded hardwood (beech, oak)"
+      ],
+      "height_range_cm": [
+        8,
+        25
+      ],
+      "hero_media_id": "med_00008",
+      "first_seen_at": "2025-12-01T15:10:35.000Z",
+      "last_seen_at": "2026-04-05T11:43:01.000Z",
+      "sighting_count": 3
+    },
+    {
+      "id": "spc_0012",
+      "dex_number": 12,
+      "common_name": "Reindeer Lichen",
+      "latin_name": "Cladonia rangiferina",
+      "type": [
+        "lichen"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 2,
+      "preferred_substrate": [
+        "sandy soil",
+        "rock"
+      ],
+      "height_range_cm": [
+        4,
+        10
+      ],
+      "hero_media_id": "med_00037",
+      "first_seen_at": "2025-07-23T13:52:00.000Z",
+      "last_seen_at": "2026-05-05T14:46:01.000Z",
+      "sighting_count": 9
+    },
+    {
+      "id": "spc_0013",
+      "dex_number": 13,
+      "common_name": "Sphagnum Moss",
+      "latin_name": "Sphagnum cymbifolium",
+      "type": [
+        "moss"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 3,
+      "preferred_substrate": [
+        "wet acidic soil"
+      ],
+      "height_range_cm": [
+        3,
+        15
+      ],
+      "hero_media_id": "med_00025",
+      "first_seen_at": "2025-03-22T07:07:00.500Z",
+      "last_seen_at": "2026-04-05T11:55:25.000Z",
+      "sighting_count": 9
+    },
+    {
+      "id": "spc_0014",
+      "dex_number": 14,
+      "common_name": "Big Bluestem",
+      "latin_name": "Andropogon gerardii",
+      "type": [
+        "grass"
+      ],
+      "rarity": "uncommon",
+      "shade_tolerance": 0,
+      "preferred_substrate": [
+        "loam",
+        "prairie soil"
+      ],
+      "height_range_cm": [
+        120,
+        240
+      ],
+      "hero_media_id": "med_00026",
+      "first_seen_at": "2025-03-22T07:08:38.500Z",
+      "last_seen_at": "2026-05-05T14:46:00.500Z",
+      "sighting_count": 5
+    },
+    {
+      "id": "spc_0015",
+      "dex_number": 15,
+      "common_name": "Eastern Chipmunk",
+      "latin_name": "Tamias striatus",
+      "type": [
+        "fauna"
+      ],
+      "rarity": "common",
+      "shade_tolerance": 3,
+      "preferred_substrate": [
+        "mixed forest floor"
+      ],
+      "height_range_cm": [
+        12,
+        18
+      ],
+      "hero_media_id": "med_00033",
+      "first_seen_at": "2025-04-23T12:09:26.000Z",
+      "last_seen_at": "2026-02-26T14:31:00.000Z",
+      "sighting_count": 5
+    },
+    {
+      "id": "spc_0016",
+      "dex_number": 16,
+      "common_name": "Eastern Bluebird",
+      "latin_name": "Sialia sialis",
+      "type": [
+        "fauna"
+      ],
+      "rarity": "rare",
+      "shade_tolerance": 1,
+      "preferred_substrate": [
+        "meadow edge"
+      ],
+      "height_range_cm": [
+        16,
+        21
+      ],
+      "hero_media_id": "med_00033",
+      "first_seen_at": "2025-04-23T12:09:26.500Z",
+      "last_seen_at": "2026-02-26T14:34:07.000Z",
+      "sighting_count": 10
+    }
+  ]
+}

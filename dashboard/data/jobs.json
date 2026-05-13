@@ -1,0 +1,369 @@
+{
+  "items": [
+    {
+      "id": "job_00001",
+      "status": "done",
+      "submitted_at": "2026-05-05T14:45:00.000Z",
+      "started_at": "2026-05-05T14:45:30.000Z",
+      "finished_at": "2026-05-05T14:47:00.000Z",
+      "source_media_ids": [
+        "med_00001"
+      ],
+      "produced_sighting_ids": [
+        "sig_00001",
+        "sig_00002",
+        "sig_00003"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00002",
+      "status": "done",
+      "submitted_at": "2025-11-17T18:43:00.000Z",
+      "started_at": "2025-11-17T18:43:30.000Z",
+      "finished_at": "2025-11-17T18:48:00.000Z",
+      "source_media_ids": [
+        "med_00002",
+        "med_00003",
+        "med_00004",
+        "med_00005"
+      ],
+      "produced_sighting_ids": [
+        "sig_00004",
+        "sig_00005",
+        "sig_00006",
+        "sig_00007",
+        "sig_00008",
+        "sig_00009"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00003",
+      "status": "done",
+      "submitted_at": "2025-12-01T15:06:00.000Z",
+      "started_at": "2025-12-01T15:06:30.000Z",
+      "finished_at": "2025-12-01T15:11:00.000Z",
+      "source_media_ids": [
+        "med_00006",
+        "med_00007",
+        "med_00008",
+        "med_00009"
+      ],
+      "produced_sighting_ids": [
+        "sig_00010",
+        "sig_00011",
+        "sig_00012",
+        "sig_00013",
+        "sig_00014",
+        "sig_00015",
+        "sig_00016",
+        "sig_00017",
+        "sig_00018"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00004",
+      "status": "done",
+      "submitted_at": "2025-08-15T15:58:00.000Z",
+      "started_at": "2025-08-15T15:58:30.000Z",
+      "finished_at": "2025-08-15T16:03:00.000Z",
+      "source_media_ids": [
+        "med_00010",
+        "med_00011",
+        "med_00012",
+        "med_00013"
+      ],
+      "produced_sighting_ids": [
+        "sig_00019",
+        "sig_00020",
+        "sig_00021",
+        "sig_00022",
+        "sig_00023",
+        "sig_00024",
+        "sig_00025"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00005",
+      "status": "done",
+      "submitted_at": "2026-01-12T07:36:00.000Z",
+      "started_at": "2026-01-12T07:36:30.000Z",
+      "finished_at": "2026-01-12T07:39:00.000Z",
+      "source_media_ids": [
+        "med_00014",
+        "med_00015"
+      ],
+      "produced_sighting_ids": [
+        "sig_00026",
+        "sig_00027",
+        "sig_00028",
+        "sig_00029"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00006",
+      "status": "done",
+      "submitted_at": "2026-02-26T14:30:00.000Z",
+      "started_at": "2026-02-26T14:30:30.000Z",
+      "finished_at": "2026-02-26T14:33:00.000Z",
+      "source_media_ids": [
+        "med_00016",
+        "med_00017"
+      ],
+      "produced_sighting_ids": [
+        "sig_00030",
+        "sig_00031",
+        "sig_00032",
+        "sig_00033"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00007",
+      "status": "done",
+      "submitted_at": "2026-04-05T11:42:00.000Z",
+      "started_at": "2026-04-05T11:42:30.000Z",
+      "finished_at": "2026-04-05T11:47:00.000Z",
+      "source_media_ids": [
+        "med_00018",
+        "med_00019",
+        "med_00020",
+        "med_00021"
+      ],
+      "produced_sighting_ids": [
+        "sig_00034",
+        "sig_00035",
+        "sig_00036",
+        "sig_00037",
+        "sig_00038",
+        "sig_00039",
+        "sig_00040",
+        "sig_00041",
+        "sig_00042"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00008",
+      "status": "done",
+      "submitted_at": "2025-12-10T10:24:00.000Z",
+      "started_at": "2025-12-10T10:24:30.000Z",
+      "finished_at": "2025-12-10T10:27:00.000Z",
+      "source_media_ids": [
+        "med_00022",
+        "med_00023"
+      ],
+      "produced_sighting_ids": [
+        "sig_00043",
+        "sig_00044",
+        "sig_00045",
+        "sig_00046",
+        "sig_00047"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00009",
+      "status": "done",
+      "submitted_at": "2026-01-27T15:31:00.000Z",
+      "started_at": "2026-01-27T15:31:30.000Z",
+      "finished_at": "2026-01-27T15:33:00.000Z",
+      "source_media_ids": [
+        "med_00024"
+      ],
+      "produced_sighting_ids": [
+        "sig_00048",
+        "sig_00049",
+        "sig_00050"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00010",
+      "status": "done",
+      "submitted_at": "2025-03-22T07:06:00.000Z",
+      "started_at": "2025-03-22T07:06:30.000Z",
+      "finished_at": "2025-03-22T07:09:00.000Z",
+      "source_media_ids": [
+        "med_00025",
+        "med_00026"
+      ],
+      "produced_sighting_ids": [
+        "sig_00051",
+        "sig_00052",
+        "sig_00053",
+        "sig_00054",
+        "sig_00055"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00011",
+      "status": "done",
+      "submitted_at": "2026-01-18T11:29:00.000Z",
+      "started_at": "2026-01-18T11:29:30.000Z",
+      "finished_at": "2026-01-18T11:31:00.000Z",
+      "source_media_ids": [
+        "med_00027"
+      ],
+      "produced_sighting_ids": [
+        "sig_00056"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00012",
+      "status": "done",
+      "submitted_at": "2026-01-03T16:24:00.000Z",
+      "started_at": "2026-01-03T16:24:30.000Z",
+      "finished_at": "2026-01-03T16:26:00.000Z",
+      "source_media_ids": [
+        "med_00028"
+      ],
+      "produced_sighting_ids": [
+        "sig_00057",
+        "sig_00058"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00013",
+      "status": "done",
+      "submitted_at": "2026-02-23T09:27:00.000Z",
+      "started_at": "2026-02-23T09:27:30.000Z",
+      "finished_at": "2026-02-23T09:31:00.000Z",
+      "source_media_ids": [
+        "med_00029",
+        "med_00030",
+        "med_00031"
+      ],
+      "produced_sighting_ids": [
+        "sig_00059",
+        "sig_00060",
+        "sig_00061",
+        "sig_00062",
+        "sig_00063",
+        "sig_00064"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00014",
+      "status": "done",
+      "submitted_at": "2025-04-23T12:07:00.000Z",
+      "started_at": "2025-04-23T12:07:30.000Z",
+      "finished_at": "2025-04-23T12:10:00.000Z",
+      "source_media_ids": [
+        "med_00032",
+        "med_00033"
+      ],
+      "produced_sighting_ids": [
+        "sig_00065",
+        "sig_00066",
+        "sig_00067",
+        "sig_00068"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00015",
+      "status": "done",
+      "submitted_at": "2025-06-23T10:50:00.000Z",
+      "started_at": "2025-06-23T10:50:30.000Z",
+      "finished_at": "2025-06-23T10:54:00.000Z",
+      "source_media_ids": [
+        "med_00034",
+        "med_00035",
+        "med_00036"
+      ],
+      "produced_sighting_ids": [
+        "sig_00069",
+        "sig_00070",
+        "sig_00071",
+        "sig_00072"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00016",
+      "status": "done",
+      "submitted_at": "2025-07-23T13:51:00.000Z",
+      "started_at": "2025-07-23T13:51:30.000Z",
+      "finished_at": "2025-07-23T13:53:00.000Z",
+      "source_media_ids": [
+        "med_00037"
+      ],
+      "produced_sighting_ids": [
+        "sig_00073"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00017",
+      "status": "running",
+      "submitted_at": "2026-05-13T17:57:55.000Z",
+      "started_at": "2026-05-13T17:58:00.000Z",
+      "source_media_ids": [
+        "med_00038",
+        "med_00039"
+      ],
+      "progress_pct": 42
+    },
+    {
+      "id": "job_00018",
+      "status": "queued",
+      "submitted_at": "2026-05-13T17:58:40.000Z",
+      "source_media_ids": [
+        "med_00040",
+        "med_00041"
+      ],
+      "progress_pct": 0
+    },
+    {
+      "id": "job_00019",
+      "status": "done",
+      "submitted_at": "2026-04-02T17:17:00.000Z",
+      "started_at": "2026-04-02T17:17:30.000Z",
+      "finished_at": "2026-04-02T17:19:00.000Z",
+      "source_media_ids": [
+        "med_00042"
+      ],
+      "produced_sighting_ids": [
+        "sig_00074"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00020",
+      "status": "done",
+      "submitted_at": "2025-12-29T10:44:00.000Z",
+      "started_at": "2025-12-29T10:44:30.000Z",
+      "finished_at": "2025-12-29T10:46:00.000Z",
+      "source_media_ids": [
+        "med_00043"
+      ],
+      "produced_sighting_ids": [
+        "sig_00075"
+      ],
+      "progress_pct": 100
+    },
+    {
+      "id": "job_00021",
+      "status": "done",
+      "submitted_at": "2025-07-08T11:03:00.000Z",
+      "started_at": "2025-07-08T11:03:30.000Z",
+      "finished_at": "2025-07-08T11:05:00.000Z",
+      "source_media_ids": [
+        "med_00044"
+      ],
+      "produced_sighting_ids": [
+        "sig_00076"
+      ],
+      "progress_pct": 100
+    }
+  ]
+}

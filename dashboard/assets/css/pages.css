@@ -1,0 +1,109 @@
+/* Main dashboard layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "stats stats"
+    "live  dex"
+    "map   map"
+    "time  time";
+  gap: var(--space-4);
+  min-height: calc(100vh - 56px - 48px);
+}
+.dashboard-grid > .stats   { grid-area: stats; }
+.dashboard-grid > .live    { grid-area: live;  min-height: 460px; }
+.dashboard-grid > .dex     { grid-area: dex;   min-height: 460px; }
+.dashboard-grid > .map     { grid-area: map; }
+.dashboard-grid > .time    { grid-area: time; }
+
+@media (max-width: 960px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "stats" "live" "dex" "map" "time";
+  }
+  .stats-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Species detail */
+.species-page {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+.species-hero {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+.species-hero .img { aspect-ratio: 4/3; background: var(--bg-3); }
+.species-hero .meta { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+.species-hero h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--step-6);
+  line-height: 1.05;
+}
+.species-hero .latin {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--ink-1);
+  font-size: var(--step-4);
+}
+.species-hero .dex-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: var(--ink-2);
+  text-transform: uppercase;
+}
+.species-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-3);
+  font-size: var(--step-2);
+}
+.species-stats dt {
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.species-stats dd { margin: 0 0 var(--space-2) 0; font-family: var(--font-serif); }
+
+.species-body { display: flex; flex-direction: column; gap: var(--space-4); }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-3);
+}
+.gallery .tile {
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-s);
+  overflow: hidden;
+  background: var(--bg-3);
+  border: 1px solid var(--line);
+}
+.gallery .tile svg { width: 100%; height: 100%; }
+
+.weather-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: var(--step-2);
+}
+.weather-table th, .weather-table td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+.weather-table th { color: var(--ink-2); font-weight: 500; }
+
+.shade-pip {
+  display: inline-flex; gap: 2px;
+}
+.shade-pip span {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--ink-3);
+}
+.shade-pip span.on { background: var(--accent); }
