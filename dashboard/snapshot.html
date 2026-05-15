@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PlantDex · Static Snapshot</title>
+<style>:root {
+  --bg-0: #0E1411;
+  --bg-1: #16201B;
+  --bg-2: #1E2A24;
+  --bg-3: #243329;
+  --ink-0: #ECF3EE;
+  --ink-1: #A8B6AC;
+  --ink-2: #6E7C72;
+  --ink-3: #485549;
+  --accent: #C8E26A;
+  --accent-2: #F2B14B;
+  --rare: #B79CFF;
+  --legendary: #FFD66B;
+  --danger: #E26A6A;
+  --line: #283631;
+  --line-strong: #3A4A41;
+
+  --t-flowering-fg: #F49AC2;  --t-flowering-bg: #2A1820;
+  --t-foliage-fg:   #6FCF7A;  --t-foliage-bg:   #122016;
+  --t-fungus-fg:    #C48A4E;  --t-fungus-bg:    #241813;
+  --t-fauna-fg:     #E26A6A;  --t-fauna-bg:     #2A1414;
+  --t-lichen-fg:    #9BD3A8;  --t-lichen-bg:    #16221A;
+  --t-moss-fg:      #4FA37A;  --t-moss-bg:      #11201A;
+  --t-grass-fg:     #C8E26A;  --t-grass-bg:     #1A2010;
+
+  --r-common-fg:    #A8B6AC;
+  --r-uncommon-fg:  #6FCF7A;
+  --r-rare-fg:      #B79CFF;
+  --r-legendary-fg: #FFD66B;
+
+  --p-dawn:      #FFB97A;
+  --p-golden_am: #F2B14B;
+  --p-midday:    #ECF3EE;
+  --p-golden_pm: #F49A6A;
+  --p-dusk:      #9C7AE2;
+  --p-night:     #5A6B92;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 20px;
+  --shadow-1: 0 1px 0 rgba(0,0,0,.6), 0 6px 18px rgba(0,0,0,.4);
+  --shadow-2: 0 12px 40px rgba(0,0,0,.6);
+
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans:  'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-mono:  'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --step-1: 12px;
+  --step-2: 14px;
+  --step-3: 16px;
+  --step-4: 20px;
+  --step-5: 28px;
+  --step-6: 40px;
+  --step-7: 56px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+}
+
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg-0);
+  color: var(--ink-0);
+  font-family: var(--font-sans);
+  font-size: var(--step-3);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg, video { display: block; max-width: 100%; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font-family: inherit; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: 56px 1fr;
+  height: 100vh;
+}
+.app-shell > header { grid-column: 1 / -1; }
+.app-shell > aside  { grid-row: 2 / 3;  overflow: auto; border-right: 1px solid var(--line); }
+.app-shell > main   { grid-row: 2 / 3; overflow: auto; }
+
+header.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: 0 var(--space-5);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-1);
+}
+.topbar .brand {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--step-4);
+  letter-spacing: .2px;
+}
+.topbar .brand small {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  color: var(--ink-2);
+  margin-left: var(--space-2);
+}
+.topbar nav {
+  display: flex;
+  gap: var(--space-4);
+  margin-left: var(--space-6);
+}
+.topbar nav a {
+  color: var(--ink-1);
+  font-family: var(--font-mono);
+  font-size: var(--step-2);
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+.topbar nav a.active { color: var(--ink-0); border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+.topbar .spacer { flex: 1; }
+.topbar .session-pill {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+main.content { padding: var(--space-5); }
+.page-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: var(--step-5);
+  margin: 0 0 var(--space-4) 0;
+}
+.grid { display: grid; gap: var(--space-4); }
+.stack { display: flex; flex-direction: column; gap: var(--space-3); }
+.cluster { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.row { display: flex; align-items: center; gap: var(--space-3); }
+.muted { color: var(--ink-2); }
+.mono { font-family: var(--font-mono); }
+.serif { font-family: var(--font-serif); }
+
+
+/* ---- Panels ------------------------------------------------------------- */
+.panel {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px var(--space-4);
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(to bottom, rgba(255,255,255,.02), transparent);
+}
+.panel-header .label {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.panel-header .title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: var(--step-4);
+}
+.panel-body { padding: var(--space-4); overflow: auto; flex: 1; }
+.panel-body.no-pad { padding: 0; }
+
+/* ---- KPI / stats strip -------------------------------------------------- */
+.stats-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+.kpi {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: var(--space-4);
+}
+.kpi .k {
+  font-family: var(--font-mono);
+  font-size: var(--step-1);
+  color: var(--ink-2);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.kpi .v {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--step-6);
+  line-height: 1.1;
+  margin-top: 4px;
+}
+.kpi .sub { font-size: var(--step-2); color: var(--ink-1); margin-top: 2px; }
+
+/* ---- Type & rarity badges ---------------------------------------------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  border: 1px solid;
+}
+.badge.flowering { color: var(--t-flowering-fg); background: var(--t-flowering-bg); border-color: color-mix(in srgb, var(--t-flowering-fg) 30%, transparent); }
+.badge.foliage   { color: var(--t-foliage-fg);   background: var(--t-foliage-bg);   border-color: color-mix(in srgb, var(--t-foliage-fg) 30%, transparent); }
+.badge.fungus    { color: var(--t-fungus-fg);    background: var(--t-fungus-bg);    border-color: color-mix(in srgb, var(--t-fungus-fg) 30%, transparent); }
+.badge.fauna     { color: var(--t-fauna-fg);     background: var(--t-fauna-bg);     border-color: color-mix(in srgb, var(--t-fauna-fg) 30%, transparent); }
+.badge.lichen    { color: var(--t-lichen-fg);    background: var(--t-lichen-bg);    border-color: color-mix(in srgb, var(--t-lichen-fg) 30%, transparent); }
+.badge.moss      { color: var(--t-moss-fg);      background: var(--t-moss-bg);      border-color: color-mix(in srgb, var(--t-moss-fg) 30%, transparent); }
+.badge.grass     { color: var(--t-grass-fg);     background: var(--t-grass-bg);     border-color: color-mix(in srgb, var(--t-grass-fg) 30%, transparent); }
+
+.rarity-chip {
+  display: inline-flex;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 2px 8px;
+  border: 1px solid;
+}
+.rarity-chip.common    { color: var(--r-common-fg);    border-color: color-mix(in srgb, var(--r-common-fg) 40%, transparent); }
+.rarity-chip.uncommon  { color: var(--r-uncommon-fg);  border-color: color-mix(in srgb, var(--r-uncommon-fg) 40%, transparent); }
+.rarity-chip.rare      { color: var(--r-rare-fg);      border-color: color-mix(in srgb, var(--r-rare-fg) 40%, transparent); }
+.rarity-chip.legendary { color: var(--r-legendary-fg); border-color: color-mix(in srgb, var(--r-legendary-fg) 50%, transparent); background: color-mix(in srgb, var(--r-legendary-fg) 6%, transparent); }
+
+/* ---- Dex tiles ---------------------------------------------------------- */
+.dex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-4);
+}
+.dex-tile {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  text-decoration: none;
+  color: inherit;
+}
+.dex-tile:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-1); text-decoration: none; }
+.dex-tile.empty { opacity: .55; cursor: default; }
+.dex-tile.empty:hover { transform: none; border-color: var(--line); box-shadow: none; }
+.dex-tile .img {
+  aspect-ratio: 4 / 3;
+  position: relative;
+  background: var(--bg-3);
+}
+.dex-tile .img svg { width: 100%; height: 100%; display: block; }
+.dex-tile .rarity-bar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 3px;
+}
+.dex-tile.rarity-common    .rarity-bar { background: var(--ink-3); }
+.dex-tile.rarity-uncommon  .rarity-bar { background: var(--r-uncommon-fg); }
+.dex-tile.rarity-rare      .rarity-bar { background: var(--r-rare-fg); }
+.dex-tile.rarity-legendary .rarity-bar { background: var(--r-legendary-fg); box-shadow: 0 0 10px var(--r-legendary-fg); }
+.dex-tile .meta { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px; }
+.dex-tile .dex-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--ink-2);
+}
+.dex-tile .name {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: var(--step-4);
+  line-height: 1.15;
+}
+.dex-tile .latin {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--step-2);
+  color: var(--ink-1);
+}
+.dex-tile .footer {
+  margin-top: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dex-tile .count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+/* ---- Live feed ---------------------------------------------------------- */
+.feed-list { display: flex; flex-direction: column; gap: 6px; padding: var(--space-2); }
+.feed-row {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: 8px;
+  border-radius: var(--radius-s);
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+}
+.feed-row.live { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.feed-row .thumb { width: 56px; height: 42px; border-radius: 4px; overflow: hidden; background: var(--bg-3); }
+.feed-row .thumb svg { width: 100%; height: 100%; }
+.feed-row .meta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.feed-row .meta .top {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-2);
+  display: flex; gap: 8px; align-items: center;
+}
+.feed-row .status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink-3); }
+.feed-row.live .status-dot { background: var(--accent); box-shadow: 0 0 6px var(--accent); animation: pulse 1.6s infinite; }
+.feed-row.queued .status-dot { background: var(--accent-2); }
+.feed-row.done .status-dot { background: var(--ink-3); }
+.feed-row .pills { display: flex; flex-wrap: wrap; gap: 4px; }
+.feed-row .conf {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--ink-1);
+  min-width: 90px;
+  text-align: right;
+}
+.feed-row .progress { width: 100%; height: 3px; background: var(--bg-3); border-radius: 999px; overflow: hidden; }
+.feed-row .progress .bar { height: 100%; background: var(--accent); transition: width .4s ease; }
+@keyframes pulse { 50% { opacity: .35; } }
+
+/* ---- Filters ------------------------------------------------------------ */
+.filter-rail { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-4); }
+.filter-rail h3 {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin: 0 0 var(--space-2) 0;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: var(--step-2);
+  color: var(--ink-1);
+  background: transparent;
+  cursor: pointer;
+  user-select: none;
+}
+.chip:hover { border-color: var(--line-strong); color: var(--ink-0); }
+.chip.on { color: var(--bg-0); background: var(--accent); border-color: var(--accent); }
+.filter-rail select, .filter-rail input[type="date"], .filter-rail input[type="range"] {
+  background: var(--bg-2);
+  color: var(--ink-0);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  padding: 6px 8px;
+  font-family: var(--font-sans);
+  font-size: var(--step-2);
+  width: 100%;
+}
+
+/* ---- Map --------------------------------------------------------------- */
+.map-wrap { height: 420px; position: relative; }
+.map-wrap .leaflet-container {
+  height: 100%;
+  background: var(--bg-2);
+  border-radius: var(--radius-m);
+}
+.map-pin {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-0);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.1);
+  display: block;
+}
+
+/* ---- Timeline --------------------------------------------------------- */
+.timeline { display: flex; flex-direction: column; gap: var(--space-2); }
+.timeline .swimlane {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: var(--space-3);
+  align-items: center;
+}
+.timeline .swimlane .lane-key {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--ink-2);
+  text-transform: uppercase;
+}
+.timeline .lane-track {
+  position: relative;
+  height: 56px;
+  background: linear-gradient(to right, color-mix(in srgb, var(--p-night) 30%, transparent), color-mix(in srgb, var(--p-dawn) 20%, transparent), color-mix(in srgb, var(--p-midday) 10%, transparent), color-mix(in srgb, var(--p-dusk) 20%, transparent), color-mix(in srgb, var(--p-night) 30%, transparent));
+  border-radius: var(--radius-s);
+  border: 1px solid var(--line);
+}
+.timeline .chip-media {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  width: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform .15s ease;
+}
+.timeline .chip-media:hover { transform: scaleY(1.2); }
+.timeline .chip-media.phase-dawn      { background: var(--p-dawn); }
+.timeline .chip-media.phase-golden_am { background: var(--p-golden_am); }
+.timeline .chip-media.phase-midday    { background: var(--p-midday); }
+.timeline .chip-media.phase-golden_pm { background: var(--p-golden_pm); }
+.timeline .chip-media.phase-dusk      { background: var(--p-dusk); }
+.timeline .chip-media.phase-night     { background: var(--p-night); }
+
+/* ---- Modal ------------------------------------------------------------- */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.7);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000;
+}
+.modal {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  max-width: 720px;
+  width: 90vw;
+  max-height: 86vh;
+  overflow: auto;
+  box-shadow: var(--shadow-2);
+}
+.modal header {
+  display: flex; align-items: center;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--line);
+}
+.modal header h2 { margin: 0; font-family: var(--font-serif); font-weight: 600; flex: 1; }
+.modal header .close { background: none; border: 0; color: var(--ink-1); font-size: 22px; cursor: pointer; }
+.modal .body { padding: var(--space-5); }
+
+/* ---- Detection bbox overlay ------------------------------------------ */
+.det-stage { position: relative; aspect-ratio: 4/3; background: var(--bg-3); border-radius: var(--radius-m); overflow: hidden; }
+.det-stage svg { width: 100%; height: 100%; }
+.det-bbox {
+  position: absolute;
+  border: 2px solid var(--accent);
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,.3) inset;
+  display: flex; align-items: flex-start; justify-content: flex-start;
+}
+.det-bbox .label {
+  position: absolute;
+  top: -22px; left: -2px;
+  background: var(--accent);
+  color: var(--bg-0);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 3px 3px 3px 0;
+  white-space: nowrap;
+}
+
+/* ---- Histogram (SVG) -------------------------------------------------- */
+.histogram { width: 100%; height: 140px; }
+.histogram rect { fill: var(--accent); }
+.histogram text { font-family: var(--font-mono); font-size: 10px; fill: var(--ink-2); }
+
+/* ---- Empty + loading -------------------------------------------------- */
+.empty {
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: var(--step-2);
+}
+.spinner {
+  width: 14px; height: 14px;
+  border: 2px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+
+/* Main dashboard layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "stats stats"
+    "live  dex"
+    "map   map"
+    "time  time";
+  gap: var(--space-4);
+  min-height: calc(100vh - 56px - 48px);
+}
+.dashboard-grid > .stats   { grid-area: stats; }
+.dashboard-grid > .live    { grid-area: live;  min-height: 460px; }
+.dashboard-grid > .dex     { grid-area: dex;   min-height: 460px; }
+.dashboard-grid > .map     { grid-area: map; }
+.dashboard-grid > .time    { grid-area: time; }
+
+@media (max-width: 960px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "stats" "live" "dex" "map" "time";
+  }
+  .stats-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Species detail */
+.species-page {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+.species-hero {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+.species-hero .img { aspect-ratio: 4/3; background: var(--bg-3); }
+.species-hero .meta { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+.species-hero h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: var(--step-6);
+  line-height: 1.05;
+}
+.species-hero .latin {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--ink-1);
+  font-size: var(--step-4);
+}
+.species-hero .dex-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: var(--ink-2);
+  text-transform: uppercase;
+}
+.species-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-3);
+  font-size: var(--step-2);
+}
+.species-stats dt {
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.species-stats dd { margin: 0 0 var(--space-2) 0; font-family: var(--font-serif); }
+
+.species-body { display: flex; flex-direction: column; gap: var(--space-4); }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-3);
+}
+.gallery .tile {
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-s);
+  overflow: hidden;
+  background: var(--bg-3);
+  border: 1px solid var(--line);
+}
+.gallery .tile svg { width: 100%; height: 100%; }
+
+.weather-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: var(--step-2);
+}
+.weather-table th, .weather-table td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+.weather-table th { color: var(--ink-2); font-weight: 500; }
+
+.shade-pip {
+  display: inline-flex; gap: 2px;
+}
+.shade-pip span {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--ink-3);
+}
+.shade-pip span.on { background: var(--accent); }
+
+/* Snapshot-specific tweaks: shrink the side rail label, drop the Leaflet stage */
+.app-shell { grid-template-columns: 220px 1fr; }
+.static-map { padding: 0; }
+.snapshot-banner { padding: 8px 14px; background: #1f2a24; color: var(--ink-1); font-family: var(--font-mono); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="snapshot-banner">Static snapshot · rendered 2026-05-15 02:27Z · no live server, no JS</div>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">PlantDex <small>v0.1 · field build</small></div>
+    <nav><a href="#" class="active">Dashboard</a></nav>
+    <div class="spacer"></div>
+    <div class="session-pill">16 tools · MCP live</div>
+  </header>
+  <aside>
+    <div class="filter-rail">
+      <div><h3>Search</h3><input placeholder="Goldenrod, chanterelle…" style="background:var(--bg-2); color:var(--ink-0); border:1px solid var(--line); border-radius:6px; padding:8px; width:100%;" /></div>
+      <div><h3>Type</h3><div class="cluster"><span class="chip">flowering</span><span class="chip">foliage</span><span class="chip">fungus</span><span class="chip">fauna</span><span class="chip">lichen</span><span class="chip">moss</span><span class="chip">grass</span></div></div>
+      <div><h3>Rarity</h3><div class="cluster"><span class="chip">common</span><span class="chip">uncommon</span><span class="chip">rare</span><span class="chip">legendary</span></div></div>
+      <div><h3>Shade tolerance</h3><div class="cluster"><span class="chip">0 sun</span><span class="chip">1</span><span class="chip">2</span><span class="chip">3</span><span class="chip">4 deep</span></div></div>
+      <div><h3>Date range</h3><div class="stack"><label class="mono muted" style="font-size:10px;">FROM</label><input type="date" /><label class="mono muted" style="font-size:10px;">TO</label><input type="date" /></div></div>
+    </div>
+  </aside>
+  <main class="content">
+    <h1 class="page-title">Field dashboard</h1>
+
+    <div class="dashboard-grid">
+      <div class="stats stats-strip">
+        <div class="kpi"><div class="k">Species discovered</div><div class="v">16</div><div class="sub">across the property</div></div>
+        <div class="kpi"><div class="k">Sightings · 24h</div><div class="v">0</div><div class="sub">new detections</div></div>
+        <div class="kpi"><div class="k">Active jobs</div><div class="v">2</div><div class="sub">processing now</div></div>
+        <div class="kpi"><div class="k">Sun phase</div><div class="v">Night</div><div class="sub">at primary location</div></div>
+      </div>
+
+      <div class="live panel">
+        <div class="panel-header">
+          <div class="label">01 / LIVE FEED</div>
+          <div class="title">Model processing</div>
+          <div class="row" style="margin-left:auto;"><span class="mono muted" style="font-size:11px;">snapshot · 21 jobs</span></div>
+        </div>
+        <div class="panel-body no-pad"><div class="feed-list"><div class="feed-row queued">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3068187342" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg3068187342)"/><circle cx="15.8" cy="23.3" r="78.6" fill="#A9C29E" opacity="0.65"/><circle cx="53.6" cy="36.4" r="37.6" fill="#33483B" opacity="0.69"/><circle cx="8.8" cy="31.4" r="46.2" fill="#E1D26B" opacity="0.46"/><circle cx="18.7" cy="32.4" r="38.3" fill="#33483B" opacity="0.68"/><circle cx="53.8" cy="34.1" r="73.3" fill="#A9C29E" opacity="0.68"/><circle cx="4.7" cy="21.4" r="33.6" fill="#33483B" opacity="0.46"/><line x1="1.3" y1="42" x2="-0.3" y2="25.1" stroke="#587259" stroke-width="1.6" opacity="0.6"/><line x1="11.9" y1="42" x2="9.7" y2="17.2" stroke="#587259" stroke-width="1.4" opacity="0.6"/><line x1="17.8" y1="42" x2="14.0" y2="27.1" stroke="#587259" stroke-width="1.3" opacity="0.6"/><line x1="25.3" y1="42" x2="32.2" y2="26.4" stroke="#587259" stroke-width="1.6" opacity="0.6"/><line x1="32.1" y1="42" x2="25.8" y2="19.5" stroke="#587259" stroke-width="2.2" opacity="0.6"/><line x1="40.7" y1="42" x2="45.2" y2="28.1" stroke="#587259" stroke-width="1.4" opacity="0.6"/><line x1="50.1" y1="42" x2="49.7" y2="23.7" stroke="#587259" stroke-width="2.0" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>QUEUED</span><span>·</span><span>17:58Z</span></div>
+        <div class="pills"><span class="muted mono" style="font-size:11px;">2 media in batch</span></div>
+        <div class="progress" style="margin-top:6px;"><div class="bar" style="width:0%"></div></div>
+      </div>
+      <div class="conf mono">0%</div>
+    </div><div class="feed-row live">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1681635340" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg1681635340)"/><circle cx="36.0" cy="22.9" r="65.3" fill="#33483B" opacity="0.74"/><circle cx="3.2" cy="11.6" r="30.3" fill="#A9C29E" opacity="0.56"/><circle cx="50.5" cy="2.7" r="62.7" fill="#E1D26B" opacity="0.64"/><circle cx="11.6" cy="23.5" r="34.1" fill="#A9C29E" opacity="0.72"/><circle cx="25.9" cy="24.2" r="75.1" fill="#587259" opacity="0.69"/><circle cx="41.9" cy="6.8" r="31.1" fill="#A9C29E" opacity="0.74"/><line x1="2.8" y1="42" x2="7.6" y2="16.7" stroke="#587259" stroke-width="1.1" opacity="0.6"/><line x1="9.8" y1="42" x2="7.8" y2="21.1" stroke="#587259" stroke-width="1.6" opacity="0.6"/><line x1="20.7" y1="42" x2="26.0" y2="28.7" stroke="#587259" stroke-width="1.3" opacity="0.6"/><line x1="28.3" y1="42" x2="27.7" y2="32.9" stroke="#587259" stroke-width="2.4" opacity="0.6"/><line x1="39.7" y1="42" x2="40.2" y2="14.6" stroke="#587259" stroke-width="1.7" opacity="0.6"/><line x1="50.3" y1="42" x2="53.2" y2="15.1" stroke="#587259" stroke-width="1.1" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>RUNNING</span><span>·</span><span>17:57Z</span></div>
+        <div class="pills"><span class="muted mono" style="font-size:11px;">2 media in batch</span></div>
+        <div class="progress" style="margin-top:6px;"><div class="bar" style="width:42%"></div></div>
+      </div>
+      <div class="conf mono">42%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3726788547" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg3726788547)"/><circle cx="9.6" cy="18.3" r="45.2" fill="#33483B" opacity="0.54"/><circle cx="30.3" cy="6.7" r="74.1" fill="#33483B" opacity="0.43"/><circle cx="9.3" cy="14.0" r="54.4" fill="#A9C29E" opacity="0.47"/><circle cx="4.1" cy="2.4" r="42.0" fill="#A9C29E" opacity="0.70"/><circle cx="52.1" cy="37.9" r="74.4" fill="#A9C29E" opacity="0.37"/><circle cx="33.9" cy="5.2" r="37.4" fill="#587259" opacity="0.72"/><circle cx="44.6" cy="16.7" r="52.7" fill="#33483B" opacity="0.68"/><circle cx="27.9" cy="1.8" r="28.0" fill="#587259" opacity="0.59"/><circle cx="3.1" cy="14.6" r="42.5" fill="#33483B" opacity="0.67"/><line x1="6.4" y1="42" x2="13.2" y2="19.8" stroke="#587259" stroke-width="1.7" opacity="0.6"/><line x1="14.8" y1="42" x2="20.5" y2="31.2" stroke="#587259" stroke-width="1.0" opacity="0.6"/><line x1="27.5" y1="42" x2="24.4" y2="27.2" stroke="#587259" stroke-width="1.7" opacity="0.6"/><line x1="34.2" y1="42" x2="36.7" y2="29.9" stroke="#587259" stroke-width="1.8" opacity="0.6"/><line x1="47.2" y1="42" x2="49.0" y2="16.4" stroke="#587259" stroke-width="1.7" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>14:45Z</span></div>
+        <div class="pills"><span class="badge foliage">Sugar Maple Sapling</span><span class="badge grass">Big Bluestem</span><span class="badge lichen">Reindeer Lichen</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg758562467" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg758562467)"/><circle cx="3.6" cy="34.1" r="30.4" fill="#0E1A14" opacity="0.47"/><circle cx="8.3" cy="2.7" r="34.5" fill="#3C5A3B" opacity="0.63"/><circle cx="14.6" cy="10.4" r="33.5" fill="#3C5A3B" opacity="0.44"/><circle cx="39.6" cy="38.4" r="52.2" fill="#7BA56B" opacity="0.45"/><circle cx="10.7" cy="21.3" r="29.0" fill="#3C5A3B" opacity="0.59"/><circle cx="52.1" cy="19.7" r="76.1" fill="#7BA56B" opacity="0.54"/><line x1="5.7" y1="42" x2="6.9" y2="21.1" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/><line x1="17.5" y1="42" x2="17.2" y2="30.2" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="35.9" y1="42" x2="31.2" y2="21.7" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="46.2" y1="42" x2="42.4" y2="28.0" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>11:42Z</span></div>
+        <div class="pills"><span class="badge lichen">Reindeer Lichen</span><span class="badge foliage">Sugar Maple Sapling</span><span class="badge fungus">Lion&#39;s Mane</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1099932422" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg1099932422)"/><circle cx="49.5" cy="37.9" r="42.2" fill="#7BA56B" opacity="0.45"/><circle cx="15.0" cy="9.5" r="53.2" fill="#1F3424" opacity="0.63"/><circle cx="46.4" cy="19.4" r="26.6" fill="#7BA56B" opacity="0.52"/><circle cx="32.4" cy="6.6" r="36.6" fill="#0E1A14" opacity="0.62"/><circle cx="55.6" cy="11.5" r="40.2" fill="#1F3424" opacity="0.40"/><circle cx="49.7" cy="30.9" r="31.8" fill="#3C5A3B" opacity="0.60"/><line x1="8.1" y1="42" x2="1.3" y2="20.8" stroke="#1F3424" stroke-width="2.4" opacity="0.6"/><line x1="18.9" y1="42" x2="17.0" y2="27.2" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/><line x1="35.1" y1="42" x2="32.9" y2="14.4" stroke="#1F3424" stroke-width="2.2" opacity="0.6"/><line x1="44.3" y1="42" x2="46.1" y2="24.7" stroke="#1F3424" stroke-width="1.3" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>17:17Z</span></div>
+        <div class="pills"><span class="badge flowering">Common Milkweed</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg4174381852" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg4174381852)"/><circle cx="15.0" cy="16.4" r="35.8" fill="#A9C29E" opacity="0.70"/><circle cx="37.0" cy="35.4" r="52.0" fill="#33483B" opacity="0.42"/><circle cx="55.6" cy="18.8" r="79.2" fill="#587259" opacity="0.74"/><circle cx="49.6" cy="4.5" r="74.2" fill="#E1D26B" opacity="0.53"/><circle cx="26.4" cy="2.6" r="77.6" fill="#33483B" opacity="0.70"/><circle cx="18.1" cy="35.4" r="44.3" fill="#A9C29E" opacity="0.57"/><circle cx="50.3" cy="40.2" r="36.0" fill="#33483B" opacity="0.58"/><line x1="2.3" y1="42" x2="-3.0" y2="18.7" stroke="#587259" stroke-width="1.0" opacity="0.6"/><line x1="21.6" y1="42" x2="23.4" y2="30.5" stroke="#587259" stroke-width="1.1" opacity="0.6"/><line x1="29.3" y1="42" x2="33.8" y2="17.4" stroke="#587259" stroke-width="1.8" opacity="0.6"/><line x1="49.5" y1="42" x2="48.8" y2="25.0" stroke="#587259" stroke-width="2.1" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>14:30Z</span></div>
+        <div class="pills"><span class="badge fauna">Eastern Chipmunk</span><span class="badge fungus">Turkey Tail</span><span class="badge moss">Sphagnum Moss</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1054980408" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg1054980408)"/><circle cx="20.7" cy="0.8" r="55.1" fill="#587259" opacity="0.59"/><circle cx="46.2" cy="4.4" r="57.4" fill="#A9C29E" opacity="0.42"/><circle cx="4.6" cy="29.6" r="69.0" fill="#E1D26B" opacity="0.65"/><circle cx="25.6" cy="35.0" r="37.3" fill="#A9C29E" opacity="0.61"/><circle cx="49.7" cy="34.7" r="63.8" fill="#E1D26B" opacity="0.70"/><circle cx="24.5" cy="5.4" r="64.6" fill="#587259" opacity="0.64"/><circle cx="33.8" cy="2.2" r="27.1" fill="#A9C29E" opacity="0.59"/><circle cx="10.9" cy="3.4" r="41.9" fill="#33483B" opacity="0.56"/><line x1="5.4" y1="42" x2="-0.5" y2="20.2" stroke="#587259" stroke-width="1.0" opacity="0.6"/><line x1="9.3" y1="42" x2="4.1" y2="20.2" stroke="#587259" stroke-width="1.5" opacity="0.6"/><line x1="20.6" y1="42" x2="15.6" y2="23.6" stroke="#587259" stroke-width="1.9" opacity="0.6"/><line x1="30.4" y1="42" x2="25.0" y2="24.8" stroke="#587259" stroke-width="1.7" opacity="0.6"/><line x1="38.8" y1="42" x2="37.9" y2="17.7" stroke="#587259" stroke-width="1.2" opacity="0.6"/><line x1="51.5" y1="42" x2="52.4" y2="14.2" stroke="#587259" stroke-width="1.9" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>09:27Z</span></div>
+        <div class="pills"><span class="badge moss">Sphagnum Moss</span><span class="badge grass">Big Bluestem</span><span class="badge fauna">Eastern Bluebird</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div><div class="feed-row done">
+      <div class="thumb"><svg viewBox="0 0 56 42" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg56942666" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#587259" stop-opacity="0.9"/><stop offset="100%" stop-color="#33483B" stop-opacity="1"/></radialGradient></defs><rect width="56" height="42" fill="url(#bg56942666)"/><circle cx="27.3" cy="30.3" r="62.8" fill="#E1D26B" opacity="0.56"/><circle cx="13.8" cy="6.9" r="41.0" fill="#E1D26B" opacity="0.39"/><circle cx="21.6" cy="0.5" r="34.9" fill="#587259" opacity="0.35"/><circle cx="19.6" cy="17.4" r="67.8" fill="#587259" opacity="0.71"/><circle cx="2.4" cy="29.8" r="27.4" fill="#A9C29E" opacity="0.58"/><circle cx="47.2" cy="34.0" r="23.0" fill="#A9C29E" opacity="0.72"/><line x1="6.9" y1="42" x2="5.5" y2="17.4" stroke="#587259" stroke-width="1.6" opacity="0.6"/><line x1="19.4" y1="42" x2="12.8" y2="22.3" stroke="#587259" stroke-width="2.4" opacity="0.6"/><line x1="29.8" y1="42" x2="34.5" y2="16.4" stroke="#587259" stroke-width="1.4" opacity="0.6"/><line x1="44.5" y1="42" x2="40.2" y2="15.4" stroke="#587259" stroke-width="1.2" opacity="0.6"/></svg></div>
+      <div class="meta">
+        <div class="top"><span class="status-dot"></span><span>DONE</span><span>·</span><span>15:31Z</span></div>
+        <div class="pills"><span class="badge lichen">Reindeer Lichen</span><span class="badge moss">Sphagnum Moss</span><span class="badge fauna">Eastern Bluebird</span></div>
+        
+      </div>
+      <div class="conf mono">100%</div>
+    </div></div></div>
+      </div>
+
+      <div class="dex panel">
+        <div class="panel-header">
+          <div class="label">02 / PLANTDEX</div>
+          <div class="title">Discovered species</div>
+          <div class="muted mono" style="margin-left:auto; font-size:11px;">16 species</div>
+        </div>
+        <div class="panel-body" style="padding:var(--space-4)"><div class="dex-grid"><div class="dex-tile rarity-rare">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3291409722" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg3291409722)"/><circle cx="197.0" cy="91.8" r="76.5" fill="#F2B14B" opacity="0.69"/><circle cx="14.1" cy="27.4" r="34.9" fill="#6B8C42" opacity="0.41"/><circle cx="140.5" cy="116.7" r="72.6" fill="#3F5B30" opacity="0.73"/><circle cx="125.1" cy="103.0" r="46.7" fill="#3F5B30" opacity="0.56"/><circle cx="102.3" cy="111.9" r="32.2" fill="#C8E26A" opacity="0.40"/><circle cx="114.2" cy="19.8" r="50.0" fill="#F2B14B" opacity="0.40"/><circle cx="140.7" cy="147.8" r="24.3" fill="#C8E26A" opacity="0.38"/><circle cx="56.9" cy="43.5" r="34.2" fill="#6B8C42" opacity="0.53"/><circle cx="37.5" cy="74.2" r="64.7" fill="#C8E26A" opacity="0.64"/><line x1="5.1" y1="150" x2="8.7" y2="106.6" stroke="#6B8C42" stroke-width="2.4" opacity="0.6"/><line x1="45.9" y1="150" x2="42.8" y2="57.6" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="80.6" y1="150" x2="75.8" y2="115.0" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="121.4" y1="150" x2="119.3" y2="50.5" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="164.2" y1="150" x2="170.1" y2="46.8" stroke="#6B8C42" stroke-width="1.2" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 001 · rare</div>
+        <div class="name">White Trillium</div>
+        <div class="latin">Trillium grandiflorum</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span><span class="badge foliage">foliage</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2194388555" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2194388555)"/><circle cx="68.0" cy="58.2" r="24.8" fill="#C8E26A" opacity="0.72"/><circle cx="60.9" cy="97.1" r="79.5" fill="#C8E26A" opacity="0.57"/><circle cx="163.7" cy="144.7" r="40.8" fill="#C8E26A" opacity="0.37"/><circle cx="94.2" cy="1.3" r="73.0" fill="#F2B14B" opacity="0.45"/><circle cx="191.3" cy="80.1" r="34.2" fill="#F2B14B" opacity="0.73"/><circle cx="54.5" cy="71.3" r="63.3" fill="#F2B14B" opacity="0.45"/><circle cx="195.3" cy="82.0" r="56.7" fill="#C8E26A" opacity="0.49"/><line x1="8.6" y1="150" x2="15.0" y2="78.7" stroke="#6B8C42" stroke-width="1.9" opacity="0.6"/><line x1="44.0" y1="150" x2="41.4" y2="112.3" stroke="#6B8C42" stroke-width="1.3" opacity="0.6"/><line x1="101.7" y1="150" x2="100.2" y2="93.1" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="121.6" y1="150" x2="116.9" y2="81.6" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="177.8" y1="150" x2="171.0" y2="100.5" stroke="#6B8C42" stroke-width="1.5" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 002 · uncommon</div>
+        <div class="name">Wood Anemone</div>
+        <div class="latin">Anemone quinquefolia</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1099932422" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg1099932422)"/><circle cx="176.8" cy="135.2" r="42.2" fill="#7BA56B" opacity="0.45"/><circle cx="53.5" cy="34.0" r="53.2" fill="#1F3424" opacity="0.63"/><circle cx="165.7" cy="69.3" r="26.6" fill="#7BA56B" opacity="0.52"/><circle cx="115.6" cy="23.5" r="36.6" fill="#0E1A14" opacity="0.62"/><circle cx="198.6" cy="40.9" r="40.2" fill="#1F3424" opacity="0.40"/><circle cx="177.5" cy="110.5" r="31.8" fill="#3C5A3B" opacity="0.60"/><line x1="29.1" y1="150" x2="22.3" y2="74.4" stroke="#1F3424" stroke-width="2.4" opacity="0.6"/><line x1="67.4" y1="150" x2="65.5" y2="97.1" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/><line x1="125.3" y1="150" x2="123.1" y2="51.5" stroke="#1F3424" stroke-width="2.2" opacity="0.6"/><line x1="158.3" y1="150" x2="160.1" y2="88.1" stroke="#1F3424" stroke-width="1.3" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 003 · common</div>
+        <div class="name">Common Milkweed</div>
+        <div class="latin">Asclepias syriaca</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg888244436" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#446246" stop-opacity="0.9"/><stop offset="100%" stop-color="#1C2A21" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg888244436)"/><circle cx="14.9" cy="137.2" r="51.7" fill="#1C2A21" opacity="0.51"/><circle cx="100.3" cy="111.2" r="36.3" fill="#88B077" opacity="0.63"/><circle cx="155.0" cy="83.4" r="28.7" fill="#1C2A21" opacity="0.62"/><circle cx="89.4" cy="18.0" r="41.0" fill="#D6E68C" opacity="0.41"/><circle cx="135.0" cy="78.7" r="24.8" fill="#88B077" opacity="0.64"/><circle cx="189.2" cy="102.3" r="76.2" fill="#88B077" opacity="0.68"/><circle cx="165.6" cy="143.8" r="71.2" fill="#446246" opacity="0.38"/><line x1="2.2" y1="150" x2="6.3" y2="54.3" stroke="#446246" stroke-width="1.7" opacity="0.6"/><line x1="51.8" y1="150" x2="58.3" y2="49.1" stroke="#446246" stroke-width="1.5" opacity="0.6"/><line x1="81.8" y1="150" x2="88.1" y2="107.1" stroke="#446246" stroke-width="1.8" opacity="0.6"/><line x1="113.3" y1="150" x2="117.3" y2="119.2" stroke="#446246" stroke-width="2.0" opacity="0.6"/><line x1="147.7" y1="150" x2="153.6" y2="71.5" stroke="#446246" stroke-width="1.5" opacity="0.6"/><line x1="178.3" y1="150" x2="173.1" y2="97.5" stroke="#446246" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 004 · common</div>
+        <div class="name">Wild Bergamot</div>
+        <div class="latin">Monarda fistulosa</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span></div>
+        <div class="footer"><div class="count">2 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-rare">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2000191584" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2000191584)"/><circle cx="20.7" cy="133.6" r="32.8" fill="#7BA56B" opacity="0.60"/><circle cx="148.2" cy="53.5" r="31.4" fill="#0E1A14" opacity="0.43"/><circle cx="158.3" cy="110.5" r="24.2" fill="#3C5A3B" opacity="0.47"/><circle cx="55.5" cy="25.2" r="40.6" fill="#3C5A3B" opacity="0.56"/><circle cx="81.5" cy="78.3" r="79.6" fill="#7BA56B" opacity="0.68"/><circle cx="55.4" cy="132.6" r="49.2" fill="#0E1A14" opacity="0.52"/><circle cx="44.9" cy="78.6" r="33.2" fill="#3C5A3B" opacity="0.48"/><line x1="6.9" y1="150" x2="5.4" y2="57.7" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="42.1" y1="150" x2="42.7" y2="85.5" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="83.5" y1="150" x2="85.5" y2="78.3" stroke="#1F3424" stroke-width="1.4" opacity="0.6"/><line x1="117.4" y1="150" x2="124.1" y2="94.7" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="142.2" y1="150" x2="136.6" y2="101.1" stroke="#1F3424" stroke-width="1.7" opacity="0.6"/><line x1="185.8" y1="150" x2="180.8" y2="96.4" stroke="#1F3424" stroke-width="2.3" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 005 · rare</div>
+        <div class="name">Cardinal Flower</div>
+        <div class="latin">Lobelia cardinalis</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1414671430" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg1414671430)"/><circle cx="159.5" cy="103.1" r="68.1" fill="#3C5A3B" opacity="0.46"/><circle cx="195.1" cy="27.2" r="73.4" fill="#0E1A14" opacity="0.60"/><circle cx="174.9" cy="22.6" r="43.4" fill="#3C5A3B" opacity="0.41"/><circle cx="17.6" cy="132.5" r="39.6" fill="#7BA56B" opacity="0.68"/><circle cx="8.4" cy="22.5" r="52.6" fill="#3C5A3B" opacity="0.48"/><circle cx="22.2" cy="107.0" r="40.8" fill="#3C5A3B" opacity="0.56"/><circle cx="176.1" cy="97.7" r="64.0" fill="#3C5A3B" opacity="0.68"/><circle cx="75.8" cy="78.4" r="55.4" fill="#1F3424" opacity="0.54"/><line x1="8.4" y1="150" x2="9.0" y2="60.3" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="32.5" y1="150" x2="29.8" y2="107.9" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="70.2" y1="150" x2="75.0" y2="79.4" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="97.0" y1="150" x2="101.6" y2="109.9" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="115.7" y1="150" x2="116.1" y2="102.2" stroke="#1F3424" stroke-width="2.3" opacity="0.6"/><line x1="143.0" y1="150" x2="148.6" y2="110.3" stroke="#1F3424" stroke-width="1.7" opacity="0.6"/><line x1="182.4" y1="150" x2="186.9" y2="80.3" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 006 · common</div>
+        <div class="name">Canada Goldenrod</div>
+        <div class="latin">Solidago canadensis</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge flowering">flowering</span><span class="badge foliage">foliage</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2917113112" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2917113112)"/><circle cx="12.1" cy="25.4" r="79.3" fill="#7BA56B" opacity="0.74"/><circle cx="96.5" cy="7.9" r="62.4" fill="#7BA56B" opacity="0.45"/><circle cx="87.9" cy="115.9" r="33.7" fill="#1F3424" opacity="0.44"/><circle cx="30.9" cy="68.1" r="65.0" fill="#1F3424" opacity="0.40"/><circle cx="62.7" cy="101.6" r="32.9" fill="#7BA56B" opacity="0.62"/><circle cx="0.7" cy="18.9" r="65.1" fill="#7BA56B" opacity="0.53"/><circle cx="63.8" cy="7.1" r="61.3" fill="#7BA56B" opacity="0.62"/><circle cx="174.8" cy="32.4" r="35.5" fill="#3C5A3B" opacity="0.54"/><circle cx="119.0" cy="36.9" r="48.9" fill="#0E1A14" opacity="0.45"/><line x1="14.6" y1="150" x2="18.6" y2="45.4" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="47.7" y1="150" x2="53.9" y2="94.1" stroke="#1F3424" stroke-width="1.6" opacity="0.6"/><line x1="77.2" y1="150" x2="79.7" y2="114.2" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="105.3" y1="150" x2="101.5" y2="102.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="142.8" y1="150" x2="139.8" y2="47.6" stroke="#1F3424" stroke-width="1.0" opacity="0.6"/><line x1="183.8" y1="150" x2="183.0" y2="65.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 007 · uncommon</div>
+        <div class="name">Ostrich Fern</div>
+        <div class="latin">Matteuccia struthiopteris</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge foliage">foliage</span></div>
+        <div class="footer"><div class="count">7 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg628694673" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg628694673)"/><circle cx="137.9" cy="137.5" r="44.7" fill="#0E1A14" opacity="0.56"/><circle cx="110.7" cy="36.1" r="40.2" fill="#0E1A14" opacity="0.53"/><circle cx="12.5" cy="53.6" r="62.5" fill="#3C5A3B" opacity="0.68"/><circle cx="142.5" cy="135.4" r="40.3" fill="#0E1A14" opacity="0.73"/><circle cx="181.9" cy="0.2" r="53.3" fill="#7BA56B" opacity="0.57"/><circle cx="159.2" cy="51.9" r="33.3" fill="#3C5A3B" opacity="0.74"/><line x1="16.3" y1="150" x2="16.3" y2="95.4" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="104.8" y1="150" x2="100.2" y2="86.3" stroke="#1F3424" stroke-width="2.2" opacity="0.6"/><line x1="167.0" y1="150" x2="161.4" y2="69.8" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 008 · common</div>
+        <div class="name">Sugar Maple Sapling</div>
+        <div class="latin">Acer saccharum</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge foliage">foliage</span></div>
+        <div class="footer"><div class="count">10 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2667797332" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#446246" stop-opacity="0.9"/><stop offset="100%" stop-color="#1C2A21" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2667797332)"/><circle cx="12.3" cy="148.1" r="20.7" fill="#446246" opacity="0.56"/><circle cx="47.4" cy="133.6" r="58.8" fill="#D6E68C" opacity="0.71"/><circle cx="10.5" cy="14.5" r="56.6" fill="#1C2A21" opacity="0.72"/><circle cx="64.9" cy="88.6" r="35.7" fill="#D6E68C" opacity="0.68"/><circle cx="1.4" cy="119.6" r="77.4" fill="#1C2A21" opacity="0.47"/><circle cx="137.1" cy="75.4" r="67.6" fill="#D6E68C" opacity="0.38"/><circle cx="60.4" cy="128.7" r="40.5" fill="#1C2A21" opacity="0.48"/><circle cx="142.4" cy="85.1" r="46.0" fill="#D6E68C" opacity="0.71"/><circle cx="137.7" cy="85.8" r="23.2" fill="#88B077" opacity="0.55"/><line x1="5.8" y1="150" x2="12.6" y2="57.6" stroke="#446246" stroke-width="2.4" opacity="0.6"/><line x1="52.1" y1="150" x2="49.3" y2="79.3" stroke="#446246" stroke-width="2.1" opacity="0.6"/><line x1="72.7" y1="150" x2="68.2" y2="70.4" stroke="#446246" stroke-width="1.7" opacity="0.6"/><line x1="100.5" y1="150" x2="97.1" y2="102.3" stroke="#446246" stroke-width="1.3" opacity="0.6"/><line x1="142.3" y1="150" x2="147.1" y2="85.6" stroke="#446246" stroke-width="2.0" opacity="0.6"/><line x1="178.2" y1="150" x2="172.6" y2="107.0" stroke="#446246" stroke-width="2.5" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 009 · uncommon</div>
+        <div class="name">Chanterelle</div>
+        <div class="latin">Cantharellus cibarius</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge fungus">fungus</span></div>
+        <div class="footer"><div class="count">1 sighting</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2917113112" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2917113112)"/><circle cx="12.1" cy="25.4" r="79.3" fill="#7BA56B" opacity="0.74"/><circle cx="96.5" cy="7.9" r="62.4" fill="#7BA56B" opacity="0.45"/><circle cx="87.9" cy="115.9" r="33.7" fill="#1F3424" opacity="0.44"/><circle cx="30.9" cy="68.1" r="65.0" fill="#1F3424" opacity="0.40"/><circle cx="62.7" cy="101.6" r="32.9" fill="#7BA56B" opacity="0.62"/><circle cx="0.7" cy="18.9" r="65.1" fill="#7BA56B" opacity="0.53"/><circle cx="63.8" cy="7.1" r="61.3" fill="#7BA56B" opacity="0.62"/><circle cx="174.8" cy="32.4" r="35.5" fill="#3C5A3B" opacity="0.54"/><circle cx="119.0" cy="36.9" r="48.9" fill="#0E1A14" opacity="0.45"/><line x1="14.6" y1="150" x2="18.6" y2="45.4" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="47.7" y1="150" x2="53.9" y2="94.1" stroke="#1F3424" stroke-width="1.6" opacity="0.6"/><line x1="77.2" y1="150" x2="79.7" y2="114.2" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="105.3" y1="150" x2="101.5" y2="102.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="142.8" y1="150" x2="139.8" y2="47.6" stroke="#1F3424" stroke-width="1.0" opacity="0.6"/><line x1="183.8" y1="150" x2="183.0" y2="65.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 010 · common</div>
+        <div class="name">Turkey Tail</div>
+        <div class="latin">Trametes versicolor</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge fungus">fungus</span></div>
+        <div class="footer"><div class="count">10 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-legendary">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3635593575" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg3635593575)"/><circle cx="129.7" cy="38.8" r="23.7" fill="#C8E26A" opacity="0.46"/><circle cx="112.9" cy="122.6" r="68.5" fill="#C8E26A" opacity="0.65"/><circle cx="173.4" cy="93.9" r="25.2" fill="#F2B14B" opacity="0.59"/><circle cx="89.1" cy="42.6" r="58.5" fill="#6B8C42" opacity="0.40"/><circle cx="16.6" cy="3.5" r="27.9" fill="#C8E26A" opacity="0.53"/><circle cx="49.8" cy="147.7" r="21.2" fill="#F2B14B" opacity="0.46"/><circle cx="145.7" cy="93.7" r="41.7" fill="#F2B14B" opacity="0.66"/><circle cx="45.0" cy="83.7" r="28.8" fill="#6B8C42" opacity="0.38"/><circle cx="90.9" cy="130.9" r="42.5" fill="#3F5B30" opacity="0.56"/><line x1="2.5" y1="150" x2="2.8" y2="107.1" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="55.0" y1="150" x2="61.6" y2="53.7" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/><line x1="101.8" y1="150" x2="108.7" y2="55.8" stroke="#6B8C42" stroke-width="1.8" opacity="0.6"/><line x1="178.1" y1="150" x2="183.3" y2="76.3" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 011 · legendary</div>
+        <div class="name">Lion&#39;s Mane</div>
+        <div class="latin">Hericium erinaceus</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge fungus">fungus</span></div>
+        <div class="footer"><div class="count">3 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg867300936" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#446246" stop-opacity="0.9"/><stop offset="100%" stop-color="#1C2A21" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg867300936)"/><circle cx="18.0" cy="122.7" r="36.1" fill="#446246" opacity="0.39"/><circle cx="138.6" cy="134.0" r="51.8" fill="#88B077" opacity="0.73"/><circle cx="64.1" cy="73.5" r="75.2" fill="#D6E68C" opacity="0.46"/><circle cx="190.6" cy="37.4" r="34.7" fill="#446246" opacity="0.56"/><circle cx="84.1" cy="112.6" r="35.2" fill="#446246" opacity="0.70"/><circle cx="66.8" cy="130.7" r="71.2" fill="#88B077" opacity="0.59"/><circle cx="129.9" cy="55.0" r="73.8" fill="#1C2A21" opacity="0.50"/><circle cx="130.7" cy="112.0" r="58.7" fill="#88B077" opacity="0.48"/><circle cx="85.6" cy="55.0" r="51.4" fill="#446246" opacity="0.38"/><line x1="5.7" y1="150" x2="2.8" y2="109.3" stroke="#446246" stroke-width="1.8" opacity="0.6"/><line x1="55.0" y1="150" x2="57.4" y2="46.4" stroke="#446246" stroke-width="1.6" opacity="0.6"/><line x1="119.9" y1="150" x2="123.9" y2="61.4" stroke="#446246" stroke-width="1.9" opacity="0.6"/><line x1="157.2" y1="150" x2="152.1" y2="111.9" stroke="#446246" stroke-width="1.6" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 012 · uncommon</div>
+        <div class="name">Reindeer Lichen</div>
+        <div class="latin">Cladonia rangiferina</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge lichen">lichen</span></div>
+        <div class="footer"><div class="count">9 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg2917113112" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg2917113112)"/><circle cx="12.1" cy="25.4" r="79.3" fill="#7BA56B" opacity="0.74"/><circle cx="96.5" cy="7.9" r="62.4" fill="#7BA56B" opacity="0.45"/><circle cx="87.9" cy="115.9" r="33.7" fill="#1F3424" opacity="0.44"/><circle cx="30.9" cy="68.1" r="65.0" fill="#1F3424" opacity="0.40"/><circle cx="62.7" cy="101.6" r="32.9" fill="#7BA56B" opacity="0.62"/><circle cx="0.7" cy="18.9" r="65.1" fill="#7BA56B" opacity="0.53"/><circle cx="63.8" cy="7.1" r="61.3" fill="#7BA56B" opacity="0.62"/><circle cx="174.8" cy="32.4" r="35.5" fill="#3C5A3B" opacity="0.54"/><circle cx="119.0" cy="36.9" r="48.9" fill="#0E1A14" opacity="0.45"/><line x1="14.6" y1="150" x2="18.6" y2="45.4" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="47.7" y1="150" x2="53.9" y2="94.1" stroke="#1F3424" stroke-width="1.6" opacity="0.6"/><line x1="77.2" y1="150" x2="79.7" y2="114.2" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="105.3" y1="150" x2="101.5" y2="102.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/><line x1="142.8" y1="150" x2="139.8" y2="47.6" stroke="#1F3424" stroke-width="1.0" opacity="0.6"/><line x1="183.8" y1="150" x2="183.0" y2="65.9" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 013 · uncommon</div>
+        <div class="name">Sphagnum Moss</div>
+        <div class="latin">Sphagnum cymbifolium</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge moss">moss</span></div>
+        <div class="footer"><div class="count">9 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-uncommon">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg628694673" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg628694673)"/><circle cx="137.9" cy="137.5" r="44.7" fill="#0E1A14" opacity="0.56"/><circle cx="110.7" cy="36.1" r="40.2" fill="#0E1A14" opacity="0.53"/><circle cx="12.5" cy="53.6" r="62.5" fill="#3C5A3B" opacity="0.68"/><circle cx="142.5" cy="135.4" r="40.3" fill="#0E1A14" opacity="0.73"/><circle cx="181.9" cy="0.2" r="53.3" fill="#7BA56B" opacity="0.57"/><circle cx="159.2" cy="51.9" r="33.3" fill="#3C5A3B" opacity="0.74"/><line x1="16.3" y1="150" x2="16.3" y2="95.4" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="104.8" y1="150" x2="100.2" y2="86.3" stroke="#1F3424" stroke-width="2.2" opacity="0.6"/><line x1="167.0" y1="150" x2="161.4" y2="69.8" stroke="#1F3424" stroke-width="1.1" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 014 · uncommon</div>
+        <div class="name">Big Bluestem</div>
+        <div class="latin">Andropogon gerardii</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge grass">grass</span></div>
+        <div class="footer"><div class="count">5 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-common">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3291409722" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg3291409722)"/><circle cx="197.0" cy="91.8" r="76.5" fill="#F2B14B" opacity="0.69"/><circle cx="14.1" cy="27.4" r="34.9" fill="#6B8C42" opacity="0.41"/><circle cx="140.5" cy="116.7" r="72.6" fill="#3F5B30" opacity="0.73"/><circle cx="125.1" cy="103.0" r="46.7" fill="#3F5B30" opacity="0.56"/><circle cx="102.3" cy="111.9" r="32.2" fill="#C8E26A" opacity="0.40"/><circle cx="114.2" cy="19.8" r="50.0" fill="#F2B14B" opacity="0.40"/><circle cx="140.7" cy="147.8" r="24.3" fill="#C8E26A" opacity="0.38"/><circle cx="56.9" cy="43.5" r="34.2" fill="#6B8C42" opacity="0.53"/><circle cx="37.5" cy="74.2" r="64.7" fill="#C8E26A" opacity="0.64"/><line x1="5.1" y1="150" x2="8.7" y2="106.6" stroke="#6B8C42" stroke-width="2.4" opacity="0.6"/><line x1="45.9" y1="150" x2="42.8" y2="57.6" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="80.6" y1="150" x2="75.8" y2="115.0" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="121.4" y1="150" x2="119.3" y2="50.5" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="164.2" y1="150" x2="170.1" y2="46.8" stroke="#6B8C42" stroke-width="1.2" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 015 · common</div>
+        <div class="name">Eastern Chipmunk</div>
+        <div class="latin">Tamias striatus</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge fauna">fauna</span></div>
+        <div class="footer"><div class="count">5 sightings</div></div>
+      </div>
+    </div><div class="dex-tile rarity-rare">
+      <div class="img"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3291409722" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg3291409722)"/><circle cx="197.0" cy="91.8" r="76.5" fill="#F2B14B" opacity="0.69"/><circle cx="14.1" cy="27.4" r="34.9" fill="#6B8C42" opacity="0.41"/><circle cx="140.5" cy="116.7" r="72.6" fill="#3F5B30" opacity="0.73"/><circle cx="125.1" cy="103.0" r="46.7" fill="#3F5B30" opacity="0.56"/><circle cx="102.3" cy="111.9" r="32.2" fill="#C8E26A" opacity="0.40"/><circle cx="114.2" cy="19.8" r="50.0" fill="#F2B14B" opacity="0.40"/><circle cx="140.7" cy="147.8" r="24.3" fill="#C8E26A" opacity="0.38"/><circle cx="56.9" cy="43.5" r="34.2" fill="#6B8C42" opacity="0.53"/><circle cx="37.5" cy="74.2" r="64.7" fill="#C8E26A" opacity="0.64"/><line x1="5.1" y1="150" x2="8.7" y2="106.6" stroke="#6B8C42" stroke-width="2.4" opacity="0.6"/><line x1="45.9" y1="150" x2="42.8" y2="57.6" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="80.6" y1="150" x2="75.8" y2="115.0" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="121.4" y1="150" x2="119.3" y2="50.5" stroke="#6B8C42" stroke-width="2.3" opacity="0.6"/><line x1="164.2" y1="150" x2="170.1" y2="46.8" stroke="#6B8C42" stroke-width="1.2" opacity="0.6"/></svg><div class="rarity-bar"></div></div>
+      <div class="meta">
+        <div class="dex-num">No. 016 · rare</div>
+        <div class="name">Eastern Bluebird</div>
+        <div class="latin">Sialia sialis</div>
+        <div class="cluster" style="margin-top:4px"><span class="badge fauna">fauna</span></div>
+        <div class="footer"><div class="count">10 sightings</div></div>
+      </div>
+    </div></div></div>
+      </div>
+
+      <div class="map panel">
+        <div class="panel-header">
+          <div class="label">03 / SIGHTINGS MAP</div>
+          <div class="title">Geo-pinned detections</div>
+          <div class="muted mono" style="margin-left:auto; font-size:11px;">76 markers</div>
+        </div>
+        <div class="panel-body no-pad static-map"><svg viewBox="0 0 760 370" width="100%" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+    <rect width="760" height="360" fill="#16201B"/>
+    <line x1="24" y1="24" x2="736" y2="24" stroke="#1F2A24"/><line x1="24" y1="24" x2="24" y2="336" stroke="#1F2A24"/><line x1="24" y1="102" x2="736" y2="102" stroke="#1F2A24"/><line x1="202" y1="24" x2="202" y2="336" stroke="#1F2A24"/><line x1="24" y1="180" x2="736" y2="180" stroke="#1F2A24"/><line x1="380" y1="24" x2="380" y2="336" stroke="#1F2A24"/><line x1="24" y1="258" x2="736" y2="258" stroke="#1F2A24"/><line x1="558" y1="24" x2="558" y2="336" stroke="#1F2A24"/><line x1="24" y1="336" x2="736" y2="336" stroke="#1F2A24"/><line x1="736" y1="24" x2="736" y2="336" stroke="#1F2A24"/><circle cx="474.2" cy="219.0" r="34" fill="#26342B" opacity="0.6"/><text x="484.2" y="207.0" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Back Field</text><circle cx="275.3" cy="160.5" r="34" fill="#26342B" opacity="0.6"/><text x="285.3" y="148.5" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Creekside</text><circle cx="306.7" cy="303.5" r="34" fill="#26342B" opacity="0.6"/><text x="316.7" y="291.5" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Cedar Grove</text><circle cx="599.9" cy="56.5" r="34" fill="#26342B" opacity="0.6"/><text x="609.9" y="44.5" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">North Meadow</text><circle cx="76.4" cy="245.0" r="34" fill="#26342B" opacity="0.6"/><text x="86.4" y="233.0" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Pine Stand</text><circle cx="683.6" cy="186.5" r="34" fill="#26342B" opacity="0.6"/><text x="693.6" y="174.5" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Old Stone Wall</text><circle cx="400.9" cy="108.5" r="34" fill="#26342B" opacity="0.6"/><text x="410.9" y="96.5" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Pond Edge</text><circle cx="568.5" cy="206.0" r="34" fill="#26342B" opacity="0.6"/><text x="578.5" y="194.0" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">Greenhouse Path</text><circle cx="679.7" cy="184.5" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2026-05-05 14:46</title></circle><circle cx="683.1" cy="191.2" r="4" fill="#C8E26A" stroke="#0E1411" stroke-width="1.5"><title>Big Bluestem · 2026-05-05 14:46</title></circle><circle cx="686.5" cy="180.0" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2026-05-05 14:46</title></circle><circle cx="312.6" cy="288.9" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2026-04-05 11:55</title></circle><circle cx="298.1" cy="277.8" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2026-04-05 11:55</title></circle><circle cx="301.5" cy="284.4" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2026-04-05 11:55</title></circle><circle cx="305.3" cy="303.7" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2026-04-05 11:46</title></circle><circle cx="306.9" cy="306.0" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2026-04-05 11:46</title></circle><circle cx="308.7" cy="310.3" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2026-04-05 11:44</title></circle><circle cx="303.5" cy="299.4" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Lion&#39;s Mane · 2026-04-05 11:43</title></circle><circle cx="313.7" cy="301.5" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2026-04-05 11:43</title></circle><circle cx="310.3" cy="294.9" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2026-04-05 11:43</title></circle><circle cx="77.1" cy="234.9" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Common Milkweed · 2026-04-02 17:18</title></circle><circle cx="688.1" cy="180.0" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-02-26 14:34</title></circle><circle cx="684.7" cy="191.2" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2026-02-26 14:34</title></circle><circle cx="677.0" cy="193.5" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2026-02-26 14:34</title></circle><circle cx="691.6" cy="186.7" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Chipmunk · 2026-02-26 14:31</title></circle><circle cx="687.1" cy="162.6" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Chipmunk · 2026-02-23 09:29</title></circle><circle cx="676.8" cy="160.2" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-02-23 09:29</title></circle><circle cx="675.9" cy="176.1" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2026-02-23 09:29</title></circle><circle cx="683.6" cy="173.7" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2026-02-23 09:29</title></circle><circle cx="680.2" cy="167.1" r="4" fill="#C8E26A" stroke="#0E1411" stroke-width="1.5"><title>Big Bluestem · 2026-02-23 09:28</title></circle><circle cx="683.1" cy="193.3" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2026-02-23 09:28</title></circle><circle cx="689.0" cy="186.7" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-01-27 15:32</title></circle><circle cx="683.6" cy="160.6" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2026-01-27 15:32</title></circle><circle cx="687.1" cy="167.4" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2026-01-27 15:32</title></circle><circle cx="576.4" cy="210.7" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-01-18 11:30</title></circle><circle cx="565.2" cy="199.3" r="4" fill="#C8E26A" stroke="#0E1411" stroke-width="1.5"><title>Big Bluestem · 2026-01-12 07:40</title></circle><circle cx="568.7" cy="206.2" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2026-01-12 07:37</title></circle><circle cx="567.8" cy="204.0" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Lion&#39;s Mane · 2026-01-12 07:37</title></circle><circle cx="571.2" cy="210.7" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-01-12 07:37</title></circle><circle cx="302.7" cy="303.5" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2026-01-03 16:25</title></circle><circle cx="300.0" cy="297.0" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2026-01-03 16:25</title></circle><circle cx="80.5" cy="223.6" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Cardinal Flower · 2025-12-29 10:45</title></circle><circle cx="399.1" cy="96.3" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-12-10 10:28</title></circle><circle cx="402.6" cy="84.9" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-12-10 10:28</title></circle><circle cx="406.0" cy="91.8" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-12-10 10:28</title></circle><circle cx="409.4" cy="98.4" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-12-10 10:25</title></circle><circle cx="403.5" cy="87.1" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2025-12-10 10:25</title></circle><circle cx="594.3" cy="54.5" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Lion&#39;s Mane · 2025-12-01 15:10</title></circle><circle cx="590.9" cy="47.7" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-12-01 15:10</title></circle><circle cx="596.8" cy="59.0" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2025-12-01 15:10</title></circle><circle cx="595.9" cy="56.9" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-12-01 15:09</title></circle><circle cx="601.1" cy="50.0" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-12-01 15:09</title></circle><circle cx="597.7" cy="61.2" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Chipmunk · 2025-12-01 15:09</title></circle><circle cx="593.4" cy="52.4" r="4" fill="#C8E26A" stroke="#0E1411" stroke-width="1.5"><title>Big Bluestem · 2025-12-01 15:08</title></circle><circle cx="608.0" cy="63.5" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-12-01 15:07</title></circle><circle cx="604.6" cy="56.7" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2025-12-01 15:07</title></circle><circle cx="575.7" cy="208.5" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-11-17 18:46</title></circle><circle cx="572.3" cy="201.7" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2025-11-17 18:45</title></circle><circle cx="562.7" cy="199.5" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Chanterelle · 2025-11-17 18:45</title></circle><circle cx="566.1" cy="206.4" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2025-11-17 18:45</title></circle><circle cx="568.8" cy="212.8" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-11-17 18:45</title></circle><circle cx="561.1" cy="197.2" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2025-11-17 18:44</title></circle><circle cx="563.4" cy="213.0" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Wild Bergamot · 2025-08-15 16:03</title></circle><circle cx="566.9" cy="201.9" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Chipmunk · 2025-08-15 16:03</title></circle><circle cx="574.6" cy="199.5" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-08-15 16:02</title></circle><circle cx="560.0" cy="206.2" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2025-08-15 16:02</title></circle><circle cx="560.9" cy="208.5" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2025-08-15 16:01</title></circle><circle cx="564.3" cy="197.2" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Wild Bergamot · 2025-08-15 16:01</title></circle><circle cx="567.9" cy="213.2" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-08-15 15:59</title></circle><circle cx="268.3" cy="134.8" r="4" fill="#9BD3A8" stroke="#0E1411" stroke-width="1.5"><title>Reindeer Lichen · 2025-07-23 13:52</title></circle><circle cx="70.2" cy="221.4" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Canada Goldenrod · 2025-07-08 11:04</title></circle><circle cx="568.3" cy="193.8" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-06-23 10:55</title></circle><circle cx="564.9" cy="186.9" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2025-06-23 10:55</title></circle><circle cx="576.0" cy="191.4" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-06-23 10:53</title></circle><circle cx="571.0" cy="179.9" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-06-23 10:51</title></circle><circle cx="480.2" cy="199.6" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>White Trillium · 2025-04-23 12:09</title></circle><circle cx="469.9" cy="197.4" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Bluebird · 2025-04-23 12:09</title></circle><circle cx="473.3" cy="204.1" r="4" fill="#E26A6A" stroke="#0E1411" stroke-width="1.5"><title>Eastern Chipmunk · 2025-04-23 12:09</title></circle><circle cx="481.1" cy="201.9" r="4" fill="#F49AC2" stroke="#0E1411" stroke-width="1.5"><title>Wood Anemone · 2025-04-23 12:08</title></circle><circle cx="311.2" cy="301.3" r="4" fill="#C8E26A" stroke="#0E1411" stroke-width="1.5"><title>Big Bluestem · 2025-03-22 07:08</title></circle><circle cx="307.8" cy="294.7" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Sugar Maple Sapling · 2025-03-22 07:08</title></circle><circle cx="304.4" cy="305.8" r="4" fill="#6FCF7A" stroke="#0E1411" stroke-width="1.5"><title>Ostrich Fern · 2025-03-22 07:07</title></circle><circle cx="300.9" cy="299.2" r="4" fill="#4FA37A" stroke="#0E1411" stroke-width="1.5"><title>Sphagnum Moss · 2025-03-22 07:07</title></circle><circle cx="315.5" cy="310.3" r="4" fill="#C48A4E" stroke="#0E1411" stroke-width="1.5"><title>Turkey Tail · 2025-03-22 07:07</title></circle>
+    <circle cx="24" cy="356" r="4" fill="#F49AC2"/><text x="32" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">flowering</text><circle cx="94" cy="356" r="4" fill="#6FCF7A"/><text x="102" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">foliage</text><circle cx="164" cy="356" r="4" fill="#C48A4E"/><text x="172" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">fungus</text><circle cx="234" cy="356" r="4" fill="#E26A6A"/><text x="242" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">fauna</text><circle cx="304" cy="356" r="4" fill="#9BD3A8"/><text x="312" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">lichen</text><circle cx="374" cy="356" r="4" fill="#4FA37A"/><text x="382" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">moss</text><circle cx="444" cy="356" r="4" fill="#C8E26A"/><text x="452" y="359" fill="#A8B6AC" font-family="JetBrains Mono, monospace" font-size="10">grass</text>
+  </svg></div>
+      </div>
+
+      <div class="time panel">
+        <div class="panel-header">
+          <div class="label">04 / TIMELINE</div>
+          <div class="title">Capture history · by sun phase</div>
+        </div>
+        <div class="panel-body"><div class="timeline"><div class="swimlane">
+      <div class="lane-key">Dawn<br><span class="mono muted" style="font-size:10px;">0 media</span></div>
+      <div class="lane-track"></div>
+    </div><div class="swimlane">
+      <div class="lane-key">Golden AM<br><span class="mono muted" style="font-size:10px;">0 media</span></div>
+      <div class="lane-track"></div>
+    </div><div class="swimlane">
+      <div class="lane-key">Midday<br><span class="mono muted" style="font-size:10px;">33 media</span></div>
+      <div class="lane-track"><div class="chip-media phase-midday" style="left: calc(0.0% - 7px)" title="12:08Z"></div><div class="chip-media phase-midday" style="left: calc(0.0% - 7px)" title="12:09Z"></div><div class="chip-media phase-midday" style="left: calc(15.8% - 7px)" title="10:51Z"></div><div class="chip-media phase-midday" style="left: calc(15.8% - 7px)" title="10:53Z"></div><div class="chip-media phase-midday" style="left: calc(15.8% - 7px)" title="10:55Z"></div><div class="chip-media phase-midday" style="left: calc(19.7% - 7px)" title="11:04Z"></div><div class="chip-media phase-midday" style="left: calc(23.6% - 7px)" title="13:52Z"></div><div class="chip-media phase-midday" style="left: calc(29.6% - 7px)" title="15:59Z"></div><div class="chip-media phase-midday" style="left: calc(29.6% - 7px)" title="16:01Z"></div><div class="chip-media phase-midday" style="left: calc(29.6% - 7px)" title="16:02Z"></div><div class="chip-media phase-midday" style="left: calc(29.6% - 7px)" title="16:03Z"></div><div class="chip-media phase-midday" style="left: calc(54.1% - 7px)" title="18:44Z"></div><div class="chip-media phase-midday" style="left: calc(54.1% - 7px)" title="18:45Z"></div><div class="chip-media phase-midday" style="left: calc(54.1% - 7px)" title="18:45Z"></div><div class="chip-media phase-midday" style="left: calc(54.1% - 7px)" title="18:46Z"></div><div class="chip-media phase-midday" style="left: calc(57.7% - 7px)" title="15:07Z"></div><div class="chip-media phase-midday" style="left: calc(57.7% - 7px)" title="15:08Z"></div><div class="chip-media phase-midday" style="left: calc(57.7% - 7px)" title="15:09Z"></div><div class="chip-media phase-midday" style="left: calc(57.7% - 7px)" title="15:10Z"></div><div class="chip-media phase-midday" style="left: calc(66.2% - 7px)" title="16:25Z"></div><div class="chip-media phase-midday" style="left: calc(72.5% - 7px)" title="15:32Z"></div><div class="chip-media phase-midday" style="left: calc(80.2% - 7px)" title="14:31Z"></div><div class="chip-media phase-midday" style="left: calc(80.2% - 7px)" title="14:34Z"></div><div class="chip-media phase-midday" style="left: calc(89.4% - 7px)" title="17:18Z"></div><div class="chip-media phase-midday" style="left: calc(90.1% - 7px)" title="11:43Z"></div><div class="chip-media phase-midday" style="left: calc(90.1% - 7px)" title="11:44Z"></div><div class="chip-media phase-midday" style="left: calc(90.1% - 7px)" title="11:46Z"></div><div class="chip-media phase-midday" style="left: calc(90.1% - 7px)" title="11:55Z"></div><div class="chip-media phase-midday" style="left: calc(97.9% - 7px)" title="14:46Z"></div><div class="chip-media phase-midday" style="left: calc(100.0% - 7px)" title="17:58Z"></div><div class="chip-media phase-midday" style="left: calc(100.0% - 7px)" title="17:58Z"></div><div class="chip-media phase-midday" style="left: calc(100.0% - 7px)" title="17:58Z"></div><div class="chip-media phase-midday" style="left: calc(100.0% - 7px)" title="17:58Z"></div></div>
+    </div><div class="swimlane">
+      <div class="lane-key">Golden PM<br><span class="mono muted" style="font-size:10px;">0 media</span></div>
+      <div class="lane-track"></div>
+    </div><div class="swimlane">
+      <div class="lane-key">Dusk<br><span class="mono muted" style="font-size:10px;">0 media</span></div>
+      <div class="lane-track"></div>
+    </div><div class="swimlane">
+      <div class="lane-key">Night<br><span class="mono muted" style="font-size:10px;">11 media</span></div>
+      <div class="lane-track"><div class="chip-media phase-night" style="left: calc(0.0% - 7px)" title="07:07Z"></div><div class="chip-media phase-night" style="left: calc(0.0% - 7px)" title="07:08Z"></div><div class="chip-media phase-night" style="left: calc(77.8% - 7px)" title="10:25Z"></div><div class="chip-media phase-night" style="left: calc(77.8% - 7px)" title="10:28Z"></div><div class="chip-media phase-night" style="left: calc(83.5% - 7px)" title="10:45Z"></div><div class="chip-media phase-night" style="left: calc(87.6% - 7px)" title="07:37Z"></div><div class="chip-media phase-night" style="left: calc(87.6% - 7px)" title="07:40Z"></div><div class="chip-media phase-night" style="left: calc(89.4% - 7px)" title="11:30Z"></div><div class="chip-media phase-night" style="left: calc(100.0% - 7px)" title="09:28Z"></div><div class="chip-media phase-night" style="left: calc(100.0% - 7px)" title="09:29Z"></div><div class="chip-media phase-night" style="left: calc(100.0% - 7px)" title="09:29Z"></div></div>
+    </div></div></div>
+      </div>
+    </div>
+
+    <h1 class="page-title" style="margin-top:var(--space-6)">Species detail · No.011 Lion&#39;s Mane</h1>
+    <div class="species-page">
+      <div class="species-hero">
+        <div class="img"><svg viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3635593575" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="320" height="240" fill="url(#bg3635593575)"/><circle cx="207.5" cy="62.1" r="23.7" fill="#C8E26A" opacity="0.46"/><circle cx="180.7" cy="196.2" r="68.5" fill="#C48A4E" opacity="0.65"/><circle cx="277.4" cy="150.2" r="25.2" fill="#F2B14B" opacity="0.59"/><circle cx="142.5" cy="68.2" r="58.5" fill="#6B8C42" opacity="0.40"/><circle cx="26.5" cy="5.6" r="27.9" fill="#C48A4E" opacity="0.53"/><circle cx="79.7" cy="236.4" r="21.2" fill="#F2B14B" opacity="0.46"/><circle cx="233.2" cy="150.0" r="41.7" fill="#F2B14B" opacity="0.66"/><circle cx="72.0" cy="134.0" r="28.8" fill="#6B8C42" opacity="0.38"/><circle cx="145.5" cy="209.5" r="42.5" fill="#3F5B30" opacity="0.56"/><line x1="4.0" y1="240" x2="4.3" y2="171.4" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="88.0" y1="240" x2="94.6" y2="85.9" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/><line x1="162.9" y1="240" x2="169.8" y2="89.2" stroke="#6B8C42" stroke-width="1.8" opacity="0.6"/><line x1="285.0" y1="240" x2="290.1" y2="122.1" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/></svg></div>
+        <div class="meta">
+          <div class="dex-num">No. 011 · legendary</div>
+          <h1>Lion&#39;s Mane</h1>
+          <div class="latin">Hericium erinaceus</div>
+          <div class="cluster" style="margin-top:6px;">
+            <span class="badge fungus">fungus</span>
+            <span class="rarity-chip legendary">legendary</span>
+          </div>
+          <dl class="species-stats">
+            <dt>Shade tolerance</dt><dd>4 / 4<br><span class="mono muted" style="font-size:10px;">Deep shade</span></dd>
+            <dt>Substrate</dt><dd>wounded hardwood (beech, oak)</dd>
+            <dt>Bloom window</dt><dd>—</dd>
+            <dt>Height</dt><dd>8–25 cm</dd>
+            <dt>First seen</dt><dd>2025-12-01 15:10Z</dd>
+            <dt>Last seen</dt><dd>2026-04-05 11:43Z</dd>
+            <dt>Sightings</dt><dd>3</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="species-body">
+        <section class="panel">
+          <div class="panel-header"><div class="label">A</div><div class="title">Habitat distribution</div></div>
+          <div class="panel-body"><div class="row" style="gap:32px; align-items:flex-start;">
+            <div style="flex:1; min-width:200px;"><h3 class="mono muted" style="font-size:10px; letter-spacing:1px;">SHADE LEVEL</h3><svg class="histogram" viewBox="0 0 280 130"><g><rect x="56" y="112" width="37.6" height="0" rx="2"/>
+      <text x="74.8" y="126" text-anchor="middle">Full sun</text>
+      <text x="74.8" y="108" text-anchor="middle" fill="#A8B6AC">0</text></g><g><rect x="99.6" y="112" width="37.6" height="0" rx="2"/>
+      <text x="118.39999999999999" y="126" text-anchor="middle">Bright</text>
+      <text x="118.39999999999999" y="108" text-anchor="middle" fill="#A8B6AC">0</text></g><g><rect x="143.2" y="112" width="37.6" height="0" rx="2"/>
+      <text x="162" y="126" text-anchor="middle">Partial</text>
+      <text x="162" y="108" text-anchor="middle" fill="#A8B6AC">0</text></g><g><rect x="186.8" y="56" width="37.6" height="56" rx="2"/>
+      <text x="205.60000000000002" y="126" text-anchor="middle">Shaded</text>
+      <text x="205.60000000000002" y="52" text-anchor="middle" fill="#A8B6AC">1</text></g><g><rect x="230.4" y="0" width="37.6" height="112" rx="2"/>
+      <text x="249.20000000000002" y="126" text-anchor="middle">Deep shade</text>
+      <text x="249.20000000000002" y="-4" text-anchor="middle" fill="#A8B6AC">2</text></g></svg></div>
+            <div style="flex:1; min-width:200px;"><h3 class="mono muted" style="font-size:10px; letter-spacing:1px;">WEATHER</h3><svg class="histogram" viewBox="0 0 280 130"><g><rect x="56" y="0" width="212" height="112" rx="2"/>
+      <text x="162" y="126" text-anchor="middle">overcast</text>
+      <text x="162" y="-4" text-anchor="middle" fill="#A8B6AC">3</text></g></svg></div>
+          </div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-header"><div class="label">B</div><div class="title">Gallery (3)</div></div>
+          <div class="panel-body"><div class="gallery"><div class="tile" title="2026-04-05 11:43Z · 97%"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg758562467" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#1F3424" stop-opacity="0.9"/><stop offset="100%" stop-color="#0E1A14" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg758562467)"/><circle cx="12.8" cy="121.7" r="30.4" fill="#0E1A14" opacity="0.47"/><circle cx="29.8" cy="9.5" r="34.5" fill="#3C5A3B" opacity="0.63"/><circle cx="52.3" cy="37.2" r="33.5" fill="#3C5A3B" opacity="0.44"/><circle cx="141.3" cy="137.3" r="52.2" fill="#7BA56B" opacity="0.45"/><circle cx="38.3" cy="76.1" r="29.0" fill="#3C5A3B" opacity="0.59"/><circle cx="186.2" cy="70.4" r="76.1" fill="#7BA56B" opacity="0.54"/><line x1="20.4" y1="150" x2="21.5" y2="75.4" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/><line x1="62.3" y1="150" x2="62.1" y2="107.8" stroke="#1F3424" stroke-width="2.1" opacity="0.6"/><line x1="128.4" y1="150" x2="123.6" y2="77.6" stroke="#1F3424" stroke-width="2.0" opacity="0.6"/><line x1="164.9" y1="150" x2="161.1" y2="99.8" stroke="#1F3424" stroke-width="1.2" opacity="0.6"/></svg></div><div class="tile" title="2026-01-12 07:37Z · 89%"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1796671363" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#446246" stop-opacity="0.9"/><stop offset="100%" stop-color="#1C2A21" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg1796671363)"/><circle cx="163.7" cy="64.8" r="38.3" fill="#1C2A21" opacity="0.70"/><circle cx="18.2" cy="121.9" r="63.3" fill="#446246" opacity="0.73"/><circle cx="101.6" cy="98.5" r="50.2" fill="#88B077" opacity="0.74"/><circle cx="142.2" cy="64.6" r="30.5" fill="#88B077" opacity="0.50"/><circle cx="103.3" cy="64.3" r="35.1" fill="#D6E68C" opacity="0.73"/><circle cx="191.8" cy="60.7" r="65.6" fill="#88B077" opacity="0.48"/><circle cx="41.7" cy="122.2" r="79.1" fill="#88B077" opacity="0.37"/><circle cx="62.7" cy="86.2" r="25.7" fill="#446246" opacity="0.71"/><circle cx="102.6" cy="88.7" r="76.9" fill="#1C2A21" opacity="0.51"/><line x1="0.2" y1="150" x2="-6.3" y2="114.6" stroke="#446246" stroke-width="1.9" opacity="0.6"/><line x1="53.1" y1="150" x2="49.5" y2="97.0" stroke="#446246" stroke-width="1.6" opacity="0.6"/><line x1="102.7" y1="150" x2="99.0" y2="71.8" stroke="#446246" stroke-width="2.4" opacity="0.6"/><line x1="137.8" y1="150" x2="133.0" y2="118.1" stroke="#446246" stroke-width="2.0" opacity="0.6"/><line x1="170.1" y1="150" x2="175.4" y2="55.0" stroke="#446246" stroke-width="1.3" opacity="0.6"/></svg></div><div class="tile" title="2025-12-01 15:10Z · 81%"><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg3635593575" cx="50%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B8C42" stop-opacity="0.9"/><stop offset="100%" stop-color="#3F5B30" stop-opacity="1"/></radialGradient></defs><rect width="200" height="150" fill="url(#bg3635593575)"/><circle cx="129.7" cy="38.8" r="23.7" fill="#C8E26A" opacity="0.46"/><circle cx="112.9" cy="122.6" r="68.5" fill="#C8E26A" opacity="0.65"/><circle cx="173.4" cy="93.9" r="25.2" fill="#F2B14B" opacity="0.59"/><circle cx="89.1" cy="42.6" r="58.5" fill="#6B8C42" opacity="0.40"/><circle cx="16.6" cy="3.5" r="27.9" fill="#C8E26A" opacity="0.53"/><circle cx="49.8" cy="147.7" r="21.2" fill="#F2B14B" opacity="0.46"/><circle cx="145.7" cy="93.7" r="41.7" fill="#F2B14B" opacity="0.66"/><circle cx="45.0" cy="83.7" r="28.8" fill="#6B8C42" opacity="0.38"/><circle cx="90.9" cy="130.9" r="42.5" fill="#3F5B30" opacity="0.56"/><line x1="2.5" y1="150" x2="2.8" y2="107.1" stroke="#6B8C42" stroke-width="2.2" opacity="0.6"/><line x1="55.0" y1="150" x2="61.6" y2="53.7" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/><line x1="101.8" y1="150" x2="108.7" y2="55.8" stroke="#6B8C42" stroke-width="1.8" opacity="0.6"/><line x1="178.1" y1="150" x2="183.3" y2="76.3" stroke="#6B8C42" stroke-width="1.1" opacity="0.6"/></svg></div></div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-header"><div class="label">C</div><div class="title">Weather at sightings</div></div>
+          <div class="panel-body">
+            <table class="weather-table">
+              <thead><tr><th>When</th><th>Condition</th><th>Temp</th><th>Humidity</th><th>Clouds</th><th>Sun phase</th><th>Shade</th></tr></thead>
+              <tbody>
+    <tr>
+      <td>2026-04-05 11:43Z</td>
+      <td>overcast</td>
+      <td>15.6°C</td>
+      <td>69%</td>
+      <td>86%</td>
+      <td>midday</td>
+      <td>Deep shade</td>
+    </tr>
+    <tr>
+      <td>2026-01-12 07:37Z</td>
+      <td>overcast</td>
+      <td>12.2°C</td>
+      <td>76%</td>
+      <td>84%</td>
+      <td>night</td>
+      <td>Deep shade</td>
+    </tr>
+    <tr>
+      <td>2025-12-01 15:10Z</td>
+      <td>overcast</td>
+      <td>14.6°C</td>
+      <td>63%</td>
+      <td>95%</td>
+      <td>midday</td>
+      <td>Shaded</td>
+    </tr></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
